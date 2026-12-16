@@ -139,3 +139,6 @@ figcaption{font-size:22px;margin-top:13px}
   article,.pair,figure{break-inside:avoid}
   h2,h3{break-after:avoid}
 }
+
+.presse{border-top:1px solid var(--line);margin-top:42px;padding-top:32px}
+.presse p{max-width:76ch}
