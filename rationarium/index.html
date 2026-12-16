@@ -1,205 +1,175 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
-<title>Rationarium — aperçu</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans+Condensed:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-html,body{margin:0;padding:0;background:#F1F2F4;color:#14161C;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;}
-a{color:#1B2A9B;}a:hover{color:#121D75;}
-::selection{background:#E7EAF8;}
-html{scroll-behavior:smooth;}
-@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes frameUp{from{opacity:0;transform:translateY(64px)}to{opacity:1;transform:none}}
-@keyframes riseIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
-</style>
-<link rel="stylesheet" href="gallery.css">
-<script src="gallery.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Faites avancer les projets avec une vue commune du quotidien de votre équipe. Planning, tâches, congés et télétravail. Rationarium, libre et auto-hébergé.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#141516">
+  <title>Rationarium — On a tous une seule semaine.</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="socle.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-<div style="min-width:1180px">
-<header data-screen-label="En-tête" data-fx="header" style="position:sticky;top:0;z-index:50;background:#FFFFFF;border-bottom:1px solid #D5D8DE;transition:box-shadow .25s ease">
-  <div style="max-width:1140px;margin:0 auto;display:flex;align-items:center;gap:32px;padding:14px 20px">
-    <div style="font-family:'IBM Plex Serif',Georgia,serif;font-size:22px;font-weight:600;letter-spacing:.2px">Rationarium</div>
-    <nav style="display:flex;gap:24px;font-size:14px;font-weight:500;margin-left:auto">
-      <a href="#probleme" style="color:#5B6270;text-decoration:none;transition:color .15s ease" class="hover-1">Le problème</a>
-      <a href="#principe" style="color:#5B6270;text-decoration:none;transition:color .15s ease" class="hover-2">Le principe</a>
-      <a href="#ecrans" style="color:#5B6270;text-decoration:none;transition:color .15s ease" class="hover-3">Les écrans</a>
-      <a href="#roles" style="color:#5B6270;text-decoration:none;transition:color .15s ease" class="hover-4">À qui ça sert</a>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#" aria-label="Rationarium, accueil"><img src="assets/logo.png" width="38" height="38" alt=""><span>rationarium<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="#principe">Le principe</a><a href="#ecrans">Le produit</a><a href="#roles">Pour votre équipe</a><a href="#hebergement">L’héberger</a>
     </nav>
-    <a href="#cta" style="background:#1B2A9B;color:#FFFFFF;text-decoration:none;font-size:14px;font-weight:600;padding:10px 18px;border-radius:3px" class="hover-5">Demander une démo</a>
+    <a class="button button-small header-cta" href="#commencer">Parlons de votre équipe <span aria-hidden="true">↗</span></a>
   </div>
 </header>
-
-<section data-screen-label="Héros" style="background:#101A6E;color:#FFFFFF;padding:88px 20px 0">
-  <div style="max-width:1140px;margin:0 auto">
-    <div style="max-width:760px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8FA9FF;margin-bottom:20px;animation:fadeUp .55s ease both">Pilotage de projets &amp; ressources</div>
-      <h1 style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:52px;line-height:1.12;margin:0 0 22px;text-wrap:pretty;animation:fadeUp .6s ease .1s both">Vos projets, vos équipes et leur temps, enfin au même endroit.</h1>
-      <p style="font-size:19px;line-height:1.6;color:#C9D0E8;margin:0 0 32px;max-width:640px;text-wrap:pretty;animation:fadeUp .6s ease .2s both">Rationarium réunit le suivi des projets, la planification des ressources et la disponibilité réelle des équipes dans une seule application — la vision globale se lit à l'écran, elle ne se reconstruit plus à la main.</p>
-      <div style="display:flex;gap:14px;margin-bottom:56px;animation:fadeUp .6s ease .3s both">
-        <a href="#cta" style="background:#FFFFFF;color:#101A6E;text-decoration:none;font-size:15px;font-weight:600;padding:13px 24px;border-radius:3px;transition:transform .18s ease,box-shadow .18s ease" class="hover-6">Demander une démo</a>
-        <a href="#ecrans" style="border:1px solid #8FA9FF;color:#FFFFFF;text-decoration:none;font-size:15px;font-weight:600;padding:13px 24px;border-radius:3px;transition:background .18s ease" class="hover-7">Voir les écrans</a>
+<main id="contenu">
+  <section class="hero hero-v2" aria-labelledby="titre">
+    <div class="container hero-layout">
+      <div class="hero-message">
+        <p class="eyebrow"><span class="signal-mark" aria-hidden="true">✳</span> Projets × quotidien × équipe</p>
+        <h1 id="titre">On a tous<br>une seule<br><span>semaine.</span></h1>
+        <p class="hero-description">Vos projets n’occupent pas toute la semaine.<br>Votre planning devrait le savoir.</p>
+        <p class="hero-explanation">Rationarium réunit projets, quotidien et disponibilités pour organiser le travail de votre équipe.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#ecrans">Explorer Rationarium <span aria-hidden="true">↗</span></a><a class="hero-secondary" href="#principe">Voir ce que ça change <span aria-hidden="true">↓</span></a></div>
+        <p class="hero-note">Libre sous licence MIT <span aria-hidden="true">/</span> Hébergé chez vous</p>
       </div>
-    </div>
-    <div style="position:relative;width:1100px;height:640px;margin:0 auto">
-      <div data-par="0.05" style="animation:frameUp .9s cubic-bezier(.22,.61,.36,1) .35s both;will-change:transform;position:absolute;left:70px;bottom:0;width:880px;height:600px;z-index:1;border:1px solid #2A2F3B;border-bottom:none;border-radius:3px 3px 0 0;overflow:hidden;box-shadow:0 -8px 40px rgba(0,0,0,.35);background:#FFFFFF">
-        <span style="position:absolute;top:10px;right:10px;z-index:2;background:rgba(16,26,110,.92);color:#FFFFFF;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:3px">Portefeuille</span>
-        <iframe src="mockups/portefeuille-projets.html" title="Portefeuille de projets" style="width:1440px;height:982px;border:none;transform:scale(0.6111);transform-origin:top left;pointer-events:none"></iframe>
-      </div>
-      <div data-par="0.08" style="animation:frameUp 1s cubic-bezier(.22,.61,.36,1) .5s both;will-change:transform;position:absolute;left:0;bottom:0;width:520px;height:320px;z-index:2;border:1px solid #2A2F3B;border-bottom:none;border-radius:3px 3px 0 0;overflow:hidden;box-shadow:0 -10px 36px rgba(0,0,0,.4);background:#FFFFFF">
-        <span style="position:absolute;top:10px;right:10px;z-index:2;background:rgba(16,26,110,.92);color:#FFFFFF;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:3px">Planning</span>
-        <iframe src="mockups/planning-semaine.html" title="Planning des ressources — semaine" style="width:1440px;height:886px;border:none;transform:scale(0.3611);transform-origin:top left;pointer-events:none"></iframe>
-      </div>
-      <div data-par="0.11" style="animation:frameUp 1s cubic-bezier(.22,.61,.36,1) .65s both;will-change:transform;position:absolute;right:0;bottom:220px;width:540px;height:340px;z-index:3;border:1px solid #2A2F3B;border-radius:3px;overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.45);background:#FFFFFF">
-        <span style="position:absolute;top:10px;right:10px;z-index:2;background:rgba(16,26,110,.92);color:#FFFFFF;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:3px">Gantt</span>
-        <iframe src="mockups/projet-gantt.html" title="Gantt du projet" style="width:1440px;height:907px;border:none;transform:scale(0.375);transform-origin:top left;pointer-events:none"></iframe>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="probleme" data-screen-label="Le problème" style="padding:96px 20px 88px">
-  <div style="max-width:1140px;margin:0 auto">
-    <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#1B2A9B;margin-bottom:16px">Le problème</div>
-    <h2 data-reveal style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:36px;line-height:1.2;margin:0 0 48px;max-width:720px;text-wrap:pretty">Le suivi de projet échoue rarement par manque d'outils. Il échoue parce qu'il y en a trop.</h2>
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px" class="hover-8">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#7E8698;margin-bottom:14px">01</div>
-        <h3 style="font-size:18px;font-weight:600;margin:0 0 10px">Des outils dissociés</h3>
-        <p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">Le planning ici, le backlog là, les congés ailleurs. La vision globale se reconstruit à la main, dans un tableur — et elle est toujours en retard sur la réalité.</p>
-      </div>
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px" class="hover-9">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#7E8698;margin-bottom:14px">02</div>
-        <h3 style="font-size:18px;font-weight:600;margin:0 0 10px">Des frameworks trop rigides</h3>
-        <p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">Des rituels et des livrables qui prouvent surtout qu'on a respecté la méthode. Le formalisme crée des goulots d'étranglement au lieu de faire avancer le travail.</p>
-      </div>
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px" class="hover-10">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;color:#7E8698;margin-bottom:14px">03</div>
-        <h3 style="font-size:18px;font-weight:600;margin:0 0 10px">Une expertise exigée d'emblée</h3>
-        <p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">Alimenter le suivi ne devrait pas demander une maturité projet d'expert. Si la saisie est un effort, le suivi s'arrête — et le pilotage avec.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="principe" data-screen-label="Le principe" style="background:#FFFFFF;border-top:1px solid #D5D8DE;border-bottom:1px solid #D5D8DE;padding:88px 20px">
-  <div style="max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
-    <div>
-      <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#1B2A9B;margin-bottom:16px">Le principe</div>
-      <h2 data-reveal style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:34px;line-height:1.22;margin:0 0 20px;text-wrap:pretty">Une seule grille temporelle réconcilie tout ce qui occupe une personne.</h2>
-      <p style="font-size:16px;color:#5B6270;margin:0 0 16px;text-wrap:pretty">Congé, télétravail, tâche de projet, tâche hors projet, permanence, réunion : chaque occupation vit sur la même grille. La disponibilité réelle de chacun se lit directement — sans consolidation, sans double saisie.</p>
-      <p style="font-size:16px;color:#5B6270;margin:0;text-wrap:pretty">C'est ce qui permet de confronter la charge planifiée à la capacité effective des équipes, semaine après semaine, projet par projet.</p>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <div data-reveal data-hovertrans class="hover-11" style="display:flex;align-items:center;gap:12px;border:1px solid #D5D8DE;border-left:3px solid #6A4BA6;border-radius:3px;padding:13px 18px;background:#FAFAFB"><span style="width:10px;height:10px;background:#6A4BA6;border-radius:2px;flex-shrink:0"></span><span style="font-weight:600;font-size:15px">Congé</span><span style="font-size:13px;color:#5B6270;margin-left:auto;font-family:'IBM Plex Sans Condensed',sans-serif">Absence validée ou en attente</span></div>
-      <div data-reveal data-hovertrans class="hover-12" style="display:flex;align-items:center;gap:12px;border:1px solid #D5D8DE;border-left:3px solid #0C6E86;border-radius:3px;padding:13px 18px;background:#FAFAFB"><span style="width:10px;height:10px;background:#0C6E86;border-radius:2px;flex-shrink:0"></span><span style="font-weight:600;font-size:15px">Télétravail</span><span style="font-size:13px;color:#5B6270;margin-left:auto;font-family:'IBM Plex Sans Condensed',sans-serif">Présence à distance</span></div>
-      <div data-reveal data-hovertrans class="hover-13" style="display:flex;align-items:center;gap:12px;border:1px solid #D5D8DE;border-left:3px solid #1B2A9B;border-radius:3px;padding:13px 18px;background:#FAFAFB"><span style="width:10px;height:10px;background:#1B2A9B;border-radius:2px;flex-shrink:0"></span><span style="font-weight:600;font-size:15px">Tâche de projet</span><span style="font-size:13px;color:#5B6270;margin-left:auto;font-family:'IBM Plex Sans Condensed',sans-serif">Rattachée à un portefeuille</span></div>
-      <div data-reveal data-hovertrans class="hover-14" style="display:flex;align-items:center;gap:12px;border:1px solid #D5D8DE;border-left:3px solid #0F6E5C;border-radius:3px;padding:13px 18px;background:#FAFAFB"><span style="width:10px;height:10px;background:#0F6E5C;border-radius:2px;flex-shrink:0"></span><span style="font-weight:600;font-size:15px">Tâche hors projet</span><span style="font-size:13px;color:#5B6270;margin-left:auto;font-family:'IBM Plex Sans Condensed',sans-serif">Le travail récurrent compte aussi</span></div>
-      <div data-reveal data-hovertrans class="hover-15" style="display:flex;align-items:center;gap:12px;border:1px solid #D5D8DE;border-left:3px solid #5B6270;border-radius:3px;padding:13px 18px;background:#FAFAFB"><span style="width:10px;height:10px;background:#5B6270;border-radius:2px;flex-shrink:0"></span><span style="font-weight:600;font-size:15px">Permanence</span><span style="font-size:13px;color:#5B6270;margin-left:auto;font-family:'IBM Plex Sans Condensed',sans-serif">Obligations de service</span></div>
-      <div data-reveal data-hovertrans class="hover-16" style="display:flex;align-items:center;gap:12px;border:1px solid #D5D8DE;border-left:3px solid #B8420B;border-radius:3px;padding:13px 18px;background:#FAFAFB"><span style="width:10px;height:10px;background:#B8420B;border-radius:2px;flex-shrink:0"></span><span style="font-weight:600;font-size:15px">Réunion</span><span style="font-size:13px;color:#5B6270;margin-left:auto;font-family:'IBM Plex Sans Condensed',sans-serif">Événements ponctuels</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="benefices" data-screen-label="Bénéfices" style="padding:88px 20px">
-  <div style="max-width:1140px;margin:0 auto">
-    <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#1B2A9B;margin-bottom:16px">Ce que ça change</div>
-    <h2 data-reveal style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:36px;line-height:1.2;margin:0 0 48px;max-width:720px;text-wrap:pretty">Moins de reporting, plus d'avancement.</h2>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px;display:flex;gap:20px" class="hover-17">
-        <div style="width:36px;height:36px;background:#E7EAF8;color:#1B2A9B;border-radius:3px;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-weight:600;flex-shrink:0">A</div>
-        <div><h3 style="font-size:17px;font-weight:600;margin:0 0 8px">Un portefeuille consolidé, sans le demander</h3><p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">L'avancement, les jalons et la charge remontent de la saisie quotidienne des équipes. Le responsable de programme lit son portefeuille sans commander de rapport.</p></div>
-      </div>
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px;display:flex;gap:20px" class="hover-18">
-        <div style="width:36px;height:36px;background:#E7EAF8;color:#1B2A9B;border-radius:3px;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-weight:600;flex-shrink:0">B</div>
-        <div><h3 style="font-size:17px;font-weight:600;margin:0 0 8px">La disponibilité réelle dans la planification</h3><p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">Congés, télétravail et permanences sont dans la même grille que les tâches : planifier sur une capacité fictive devient impossible.</p></div>
-      </div>
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px;display:flex;gap:20px" class="hover-19">
-        <div style="width:36px;height:36px;background:#E7EAF8;color:#1B2A9B;border-radius:3px;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-weight:600;flex-shrink:0">C</div>
-        <div><h3 style="font-size:17px;font-weight:600;margin:0 0 8px">Une adhésion par l'ergonomie</h3><p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">Pas de jargon méthodologique, pas de champ obligatoire de trop. Chacun alimente son suivi en quelques gestes, au fil de l'eau.</p></div>
-      </div>
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-radius:3px;padding:28px;display:flex;gap:20px" class="hover-20">
-        <div style="width:36px;height:36px;background:#E7EAF8;color:#1B2A9B;border-radius:3px;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-weight:600;flex-shrink:0">D</div>
-        <div><h3 style="font-size:17px;font-weight:600;margin:0 0 8px">Le cadre s'adapte au projet, pas l'inverse</h3><p style="font-size:15px;color:#5B6270;margin:0;text-wrap:pretty">Kanban, jalons, Gantt : chaque projet choisit sa lecture. Aucun rituel n'est imposé pour produire de beaux livrables.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="ecrans" data-screen-label="Tour des écrans" style="background:#FFFFFF;border-top:1px solid #D5D8DE;border-bottom:1px solid #D5D8DE;padding:88px 20px">
-  <div style="max-width:1140px;margin:0 auto">
-    <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#1B2A9B;margin-bottom:16px">Les écrans</div>
-    <h2 data-reveal style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:36px;line-height:1.2;margin:0 0 12px;text-wrap:pretty">L'application, telle qu'elle est.</h2>
-    <p data-reveal style="font-size:16px;color:#5B6270;margin:0 0 32px;max-width:640px;text-wrap:pretty">Ces vues sont les maquettes réelles de l'application, intégrées telles quelles. Faites-les défiler pour explorer.</p>
-    <div data-reveal style="display:flex;gap:8px;margin-bottom:20px">
-      <button type="button" class="gallery-tab" data-src="mockups/planning-semaine.html" data-description="Planning des ressources — la semaine d&#x27;une équipe : disponibilités, tâches projets et hors projets, télétravail et congés sur la même grille." aria-controls="gallery-frame" aria-pressed="true">Planning semaine</button>
-      <button type="button" class="gallery-tab" data-src="mockups/portefeuille-projets.html" data-description="Le portefeuille consolidé — statuts, avancement et charge de chaque projet, sans demander de rapport aux équipes." aria-controls="gallery-frame" aria-pressed="false">Portefeuille projets</button>
-      <button type="button" class="gallery-tab" data-src="mockups/projet-vue-ensemble.html" data-description="La fiche d&#x27;un projet — jalons, équipe, avancement et actualité au même endroit." aria-controls="gallery-frame" aria-pressed="false">Vue d&#x27;ensemble projet</button>
-      <button type="button" class="gallery-tab" data-src="mockups/rapports-analytics.html" data-description="Les rapports — charge, capacité et tendances, construits automatiquement à partir de la saisie quotidienne." aria-controls="gallery-frame" aria-pressed="false">Rapports &amp; analytics</button>
-    </div>
-    <noscript><p>Ouvrir les maquettes : <a href="mockups/planning-semaine.html">Planning semaine</a> · <a href="mockups/portefeuille-projets.html">Portefeuille projets</a> · <a href="mockups/projet-vue-ensemble.html">Vue d&#x27;ensemble projet</a> · <a href="mockups/rapports-analytics.html">Rapports &amp; analytics</a></p></noscript>
-    <div data-reveal data-fx="galerie" style="border:1px solid #D5D8DE;border-radius:3px;overflow:hidden;width:1100px;height:640px;background:#F1F2F4">
-      <iframe id="gallery-frame" src="mockups/planning-semaine.html" title="Planning semaine" style="width:1440px;height:838px;border:none;transform:scale(0.7638);transform-origin:top left;pointer-events:auto"></iframe>
-    </div>
-    <p id="gallery-description" aria-live="polite" style="font-size:14px;color:#5B6270;margin:14px 0 0;font-family:'IBM Plex Sans Condensed',sans-serif">Planning des ressources — la semaine d&#x27;une équipe : disponibilités, tâches projets et hors projets, télétravail et congés sur la même grille.</p>
-  </div>
-</section>
-
-<section id="roles" data-screen-label="À qui ça sert" style="padding:88px 20px">
-  <div style="max-width:1140px;margin:0 auto">
-    <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#1B2A9B;margin-bottom:16px">À qui ça sert</div>
-    <h2 data-reveal style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:36px;line-height:1.2;margin:0 0 48px;max-width:720px;text-wrap:pretty">Deux lectures du même réel.</h2>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-top:3px solid #1B2A9B;border-radius:3px;padding:32px" class="hover-21">
-        <h3 style="font-family:'IBM Plex Serif',Georgia,serif;font-size:22px;font-weight:600;margin:0 0 18px">Pour l'encadrement</h3>
-        <div style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#5B6270">
-          <div style="display:flex;gap:12px"><span style="color:#1B2A9B;font-weight:600">—</span><span>Le portefeuille de projets en une vue : statuts, jalons, charge, risques.</span></div>
-          <div style="display:flex;gap:12px"><span style="color:#1B2A9B;font-weight:600">—</span><span>Des arbitrages fondés sur la disponibilité réelle, pas sur une capacité théorique.</span></div>
-          <div style="display:flex;gap:12px"><span style="color:#1B2A9B;font-weight:600">—</span><span>Des rapports qui se construisent seuls, sans solliciter les équipes.</span></div>
+      <div class="story" data-step="0" role="region" aria-label="Démonstration du parcours d’une demande, avec des données fictives">
+        <div class="story-topline"><span>UNE DEMANDE. UN FIL CONTINU.</span><span class="story-indicator">01 — 04</span></div>
+        <div class="story-stage">
+          <div class="story-orbit" aria-hidden="true"></div>
+          <div class="demo-window">
+            <div class="demo-appbar"><span class="demo-appbrand"><img src="assets/logo.png" alt="" width="22" height="22"> Rationarium</span><span class="demo-breadcrumb">Planning de l’équipe</span><span class="demo-person">CR</span></div>
+            <div class="demo-body">
+              <div class="demo-heading"><div><span class="demo-overline">ÉQUIPE NUMÉRIQUE</span><h2>La semaine de l’équipe</h2></div><span class="demo-period">10 — 14 août</span></div>
+              <div class="demo-view-controls"><span>Semaine</span><span>Mois</span><span>Activité</span><span class="demo-filter">3 personnes</span></div>
+              <div class="demo-grid" aria-hidden="true">
+                <div class="dg-head">Équipe</div><div class="dg-head">LUN <b>10</b></div><div class="dg-head">MAR <b>11</b></div><div class="dg-head dg-today">MER <b>12</b></div><div class="dg-head">JEU <b>13</b></div><div class="dg-head">VEN <b>14</b></div>
+                <div class="dg-person"><i>AB</i><span>Ana<small>Développement</small></span></div><div class="dg-cell"><span class="dg-chip dg-project">Note de cadrage</span></div><div class="dg-cell"><span class="dg-chip dg-project">Note de cadrage</span><span class="dg-chip dg-event">Réunion</span></div><div class="dg-cell dg-today"><span class="dg-chip dg-remote">Télétravail</span><span class="dg-chip dg-task">Veille</span></div><div class="dg-cell dg-target"><span class="dg-chip dg-new"><small>HORS PROJET</small>Kit d’accueil<span class="dg-state">À faire</span></span><span class="dg-add">+</span></div><div class="dg-cell"><span class="dg-chip dg-leave">Congé · PM</span></div>
+                <div class="dg-person"><i>BC</i><span>Bruno<small>Exploitation</small></span></div><div class="dg-cell"><span class="dg-chip dg-leave">Congé</span></div><div class="dg-cell"><span class="dg-chip dg-leave">Congé</span></div><div class="dg-cell dg-today"><span class="dg-chip dg-duty">Permanence support</span></div><div class="dg-cell"><span class="dg-chip dg-project">Recette</span></div><div class="dg-cell"><span class="dg-chip dg-task">Parc informatique</span></div>
+                <div class="dg-person"><i>CD</i><span>Chloé<small>Coordination</small></span></div><div class="dg-cell"><span class="dg-chip dg-task">Accueil</span></div><div class="dg-cell"><span class="dg-chip dg-event">Prestataire</span></div><div class="dg-cell dg-today"><span class="dg-chip dg-leave">Congé en attente</span></div><div class="dg-cell"><span class="dg-chip dg-duty">Support</span></div><div class="dg-cell"><span class="dg-chip dg-project">Atelier</span></div>
+              </div>
+              <div class="demo-grid-footer"><span><i></i> Projets</span><span><i></i> Quotidien</span><span><i></i> Disponibilités</span></div>
+            </div>
+          </div>
+          <div class="incoming-card" aria-hidden="true"><span class="incoming-icon">↳</span><div><span>UNE NOUVELLE DEMANDE</span><strong>Préparer le kit d’accueil</strong><small>À organiser cette semaine</small></div></div>
+          <div class="assignment-card" aria-hidden="true"><div class="card-topline"><span>Nouvelle tâche</span><span>↗</span></div><strong>Préparer le kit d’accueil</strong><div class="assignment-row"><span>Responsable</span><b><i>AB</i> Ana Berger</b></div><div class="assignment-row"><span>Date</span><b>Jeudi 13 août</b></div><div class="assignment-row"><span>Projet</span><b>Hors projet</b></div><div class="assignment-confirm">✓ Demande affectée</div></div>
+          <div class="personal-card" aria-hidden="true"><div class="personal-greeting"><span class="personal-avatar">AB</span><div><small>MON ESPACE</small><strong>Bonjour Ana.</strong></div><span class="personal-date">JEU. 13</span></div><p>Mes tâches</p><div class="personal-task"><span class="task-check"></span><div><strong>Préparer le kit d’accueil</strong><small>Hors projet · Aujourd’hui</small></div><span class="personal-status">En cours</span></div><div class="personal-other"><span>□</span> Préparer la recette du site web</div><div class="personal-footer"><span class="sync-mark">↻</span> L’état rejoint le suivi partagé</div></div>
+          <div class="shared-update" aria-hidden="true"><span>✓</span><div><strong>Le suivi est à jour.</strong><small>Kit d’accueil · En cours · Ana Berger</small></div></div>
         </div>
-      </div>
-      <div data-reveal data-hovertrans style="background:#FFFFFF;border:1px solid #D5D8DE;border-top:3px solid #0F6E5C;border-radius:3px;padding:32px" class="hover-22">
-        <h3 style="font-family:'IBM Plex Serif',Georgia,serif;font-size:22px;font-weight:600;margin:0 0 18px">Pour les équipes</h3>
-        <div style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#5B6270">
-          <div style="display:flex;gap:12px"><span style="color:#0F6E5C;font-weight:600">—</span><span>Une saisie simple, au fil de l'eau — aucune maturité projet exigée.</span></div>
-          <div style="display:flex;gap:12px"><span style="color:#0F6E5C;font-weight:600">—</span><span>Le planning personnel, les congés et les tâches au même endroit.</span></div>
-          <div style="display:flex;gap:12px"><span style="color:#0F6E5C;font-weight:600">—</span><span>Pas de rituel imposé : le suivi reflète le travail, il ne le ralentit pas.</span></div>
-        </div>
+        <div class="story-caption"><span class="story-count">01</span><p id="story-text"><strong>Regarder avant d’ajouter.</strong> Les projets et le quotidien occupent les mêmes personnes.</p></div>
+        <div class="story-controls" hidden><div role="group" aria-label="Étapes de la démonstration"><button data-story-step="0" aria-pressed="true">01 <span>Voir</span></button><button data-story-step="1" aria-pressed="false">02 <span>Affecter</span></button><button data-story-step="2" aria-pressed="false">03 <span>Avancer</span></button><button data-story-step="3" aria-pressed="false">04 <span>Retrouver</span></button></div><button id="story-play" aria-label="Mettre la démonstration en pause"><span aria-hidden="true">Ⅱ</span></button></div>
+        <p class="story-disclaimer">Parcours illustratif · données fictives · commandes simplifiées</p>
       </div>
     </div>
-  </div>
-</section>
+    <div class="hero-bottom container"><span>LA VUE D’ENSEMBLE COMMENCE PAR LES PERSONNES.</span><a href="#principe" aria-label="Découvrir le principe"><span aria-hidden="true">↓</span></a><span>FR / EN <b>·</b> CLAIR / SOMBRE</span></div>
+  </section>
+  <section class="principle-section section" id="principe" aria-labelledby="principe-titre"><span class="historique" id="probleme" aria-hidden="true"></span>
+    <div class="container">
+      <div class="principle-intro"><p class="eyebrow">01 — Changer de perspective</p><h2 id="principe-titre">Une tâche de plus.<br><span>Pas une personne de plus.</span></h2><div class="principle-copy"><span class="asterisk" aria-hidden="true">✳</span><p>Un projet n’avance jamais seul. Il partage l’équipe avec le support, les réunions, les permanences et les absences. <strong>Le bon point de départ, c’est de les voir ensemble.</strong></p></div></div>
+      <div id="semaine" class="week-demo">
+        <div class="week-toolbar">
+          <div><span class="mini-label">Une équipe, une semaine</span><h2>La semaine, avec toute sa réalité.</h2></div>
+          <div class="demo-controls" role="group" aria-label="Couches du planning illustratif" hidden>
+            <button type="button" data-layer="projects" aria-pressed="false">Les projets seuls</button>
+            <button type="button" data-layer="all" aria-pressed="true">Avec le quotidien</button>
+          </div>
+        </div>
+        <p class="scroll-hint">Faites défiler la semaine horizontalement <span aria-hidden="true">→</span></p>
+        <div class="week-scroll" role="region" tabindex="0" aria-label="Exemple de planning de trois personnes, du lundi au vendredi">
+          <table class="week-table">
+            <caption class="sr-only">Données fictives. Les activités du quotidien peuvent être masquées par les boutons de démonstration.</caption>
+            <thead><tr><th scope="col">Équipe numérique</th><th scope="col">Lundi <span>10</span></th><th scope="col">Mardi <span>11</span></th><th scope="col" class="day-current">Mercredi <span>12</span></th><th scope="col">Jeudi <span>13</span></th><th scope="col">Vendredi <span>14</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="person"><span class="avatar">AB</span><span>Ana Berger<small>Études & développement</small></span></span></th>
+                <td><span class="occupation project"><small>Site web</small>Note de cadrage</span></td>
+                <td><span class="occupation project"><small>Site web</small>Note de cadrage</span><span class="occupation meeting daily">Réunion d’équipe</span></td>
+                <td class="day-current"><span class="occupation remote daily">Télétravail</span><span class="occupation task daily">Veille technique</span></td>
+                <td><span class="occupation project"><small>Site web</small>Recette croisée</span></td>
+                <td><span class="occupation leave daily">Congé · après-midi</span></td></tr>
+              <tr><th scope="row"><span class="person"><span class="avatar avatar-alt">BC</span><span>Bruno Costa<small>Exploitation</small></span></span></th>
+                <td><span class="occupation leave daily">Congé</span></td><td><span class="occupation leave daily">Congé</span></td>
+                <td class="day-current"><span class="occupation duty daily">Permanence support</span></td>
+                <td><span class="occupation project"><small>Site web</small>Recette croisée</span></td>
+                <td><span class="occupation task daily">Mise à jour du parc</span></td></tr>
+              <tr><th scope="row"><span class="person"><span class="avatar avatar-third">CD</span><span>Chloé Dupont<small>Coordination</small></span></span></th>
+                <td><span class="occupation task daily">Accueil nouvel arrivant</span></td>
+                <td><span class="occupation meeting daily">Point prestataire</span></td>
+                <td class="day-current"><span class="occupation leave pending daily">Congé en attente</span></td>
+                <td><span class="occupation duty daily">Permanence support</span></td>
+                <td><span class="occupation project"><small>Outils internes</small>Atelier utilisateurs</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="week-bottom"><div class="legend" aria-label="Légende"><span class="key-project">Projet</span><span class="key-task">Hors projet</span><span class="key-duty">Permanence</span><span class="key-meeting">Réunion</span><span class="key-leave">Congé</span><span class="key-remote">Télétravail</span></div><span class="example-label">Exemple illustratif</span></div>
+      </div>
+      <div class="demo-insight" aria-live="polite"><span aria-hidden="true">↳</span><p id="demo-insight">Mercredi, aucun projet pour Bruno. Pourtant, sa permanence mobilise sa journée. <strong>Le quotidien change la lecture.</strong></p></div>
 
-<section data-screen-label="Chiffres clés" style="background:#FFFFFF;border-top:1px solid #D5D8DE;border-bottom:1px solid #D5D8DE;padding:56px 20px">
-  <div style="max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:24px;text-align:center">
-    <div data-reveal><div style="font-family:'IBM Plex Serif',Georgia,serif;font-size:42px;font-weight:600;color:#1B2A9B">1</div><div style="font-size:14px;color:#5B6270">grille temporelle pour toutes les occupations</div></div>
-    <div data-reveal><div style="font-family:'IBM Plex Serif',Georgia,serif;font-size:42px;font-weight:600;color:#1B2A9B" data-count="35">35</div><div style="font-size:14px;color:#5B6270">vues couvrant tout le périmètre</div></div>
-    <div data-reveal><div style="font-family:'IBM Plex Serif',Georgia,serif;font-size:42px;font-weight:600;color:#1B2A9B">FR·EN</div><div style="font-size:14px;color:#5B6270">interface bilingue</div></div>
-    <div data-reveal><div style="font-family:'IBM Plex Serif',Georgia,serif;font-size:42px;font-weight:600;color:#1B2A9B">RGAA</div><div style="font-size:14px;color:#5B6270">accessibilité conforme, deux thèmes</div></div>
-  </div>
-</section>
+    </div>
+  </section>
+  <section class="section product-section" id="ecrans" aria-labelledby="produit-titre"><span class="historique" id="gallery-frame" aria-hidden="true"></span>
+    <div class="container">
+      <div class="section-heading heading-row"><div><p class="eyebrow">02 — Le produit, pour de vrai</p><h2 id="produit-titre">Tout se rejoint.<br><span>Gardez le fil.</span></h2></div><p>Le même travail, de la semaine de l’équipe à l’accueil de chacun. Explorez les quatre vues de l’application.</p></div>
+      <div class="product-tabs" role="tablist" aria-label="Découvrir les vues du produit" hidden>
+        <button role="tab" id="tab-planning" aria-controls="panel-planning" aria-selected="true" tabindex="0">01 <span>La semaine de l’équipe</span></button>
+        <button role="tab" id="tab-accueil" aria-controls="panel-accueil" aria-selected="false" tabindex="-1">02 <span>Le travail de chacun</span></button>
+        <button role="tab" id="tab-projets" aria-controls="panel-projets" aria-selected="false" tabindex="-1">03 <span>Le portefeuille</span></button>
+        <button role="tab" id="tab-projet" aria-controls="panel-projet" aria-selected="false" tabindex="-1">04 <span>Le point projet</span></button>
+      </div>
+      <div class="product-panel" id="panel-planning" role="tabpanel" aria-labelledby="tab-planning" tabindex="0">
+        <div class="product-copy"><span class="mini-label">Le planning partagé</span><h3>Les engagements prennent leur place.</h3><p>Lisez les projets et l’activité courante dans la même semaine, par personne et par service.</p><ul><li>Tâches de projet et hors projet</li><li>Congés, télétravail et événements</li><li>Activités récurrentes et permanences</li></ul><button class="text-button zoom-button" data-image="planning" hidden>Agrandir la capture <span aria-hidden="true">↗</span></button></div>
+        <a class="screenshot-link" href="assets/captures/planning.png" data-image="planning" aria-label="Agrandir la capture du planning"><img src="assets/captures/planning.png" width="1440" height="1000" loading="lazy" alt="Planning Rationarium : les personnes en lignes, les jours en colonnes, avec tâches, permanences, congés et télétravail."></a>
+      </div>
+      <div class="product-panel" id="panel-accueil" role="tabpanel" aria-labelledby="tab-accueil" tabindex="0">
+        <div class="product-copy"><span class="mini-label">L’accueil personnel</span><h3>Chacun sait où reprendre.</h3><p>Retrouvez vos tâches, vos projets et votre planning dès la connexion. Faites évoluer l’état du travail depuis votre accueil.</p><ul><li>Travail à venir et échéances</li><li>Mise à jour de l’état des tâches</li><li>Liste personnelle et semaine à portée de main</li></ul><button class="text-button zoom-button" data-image="accueil" hidden>Agrandir la capture <span aria-hidden="true">↗</span></button></div>
+        <a class="screenshot-link" href="assets/captures/accueil.png" data-image="accueil" aria-label="Agrandir la capture de l’accueil"><img src="assets/captures/accueil.png" width="1440" height="1000" loading="lazy" alt="Accueil personnel de Camille avec indicateurs, tâches à venir, liste personnelle et extrait de planning."></a>
+      </div>
+      <div class="product-panel" id="panel-projets" role="tabpanel" aria-labelledby="tab-projets" tabindex="0">
+        <div class="product-copy"><span class="mini-label">Le portefeuille</span><h3>Gardez la perspective.</h3><p>Rapprochez les états, les priorités et l’avancement de vos projets avant de préparer le prochain point d’équipe.</p><ul><li>État et progression de chaque projet</li><li>Périodes et responsables identifiés</li><li>Recherche et filtres pour cibler la lecture</li></ul><button class="text-button zoom-button" data-image="projets" hidden>Agrandir la capture <span aria-hidden="true">↗</span></button></div>
+        <a class="screenshot-link" href="assets/captures/projets.png" data-image="projets" aria-label="Agrandir la capture du portefeuille"><img src="assets/captures/projets.png" width="1440" height="1000" loading="lazy" alt="Portefeuille de quatre projets avec priorité, responsable, dates et barre de progression."></a>
+      </div>
+      <div class="product-panel" id="panel-projet" role="tabpanel" aria-labelledby="tab-projet" tabindex="0">
+        <div class="product-copy"><span class="mini-label">La vue d’ensemble du projet</span><h3>Préparez la prochaine étape.</h3><p>Avancement, tâches, jalons et feuille de route donnent un ordre de lecture au point projet.</p><ul><li>Synthèse de l’avancement</li><li>Jalons et tâches associés</li><li>Équipe et responsabilités du projet</li></ul><button class="text-button zoom-button" data-image="projet" hidden>Agrandir la capture <span aria-hidden="true">↗</span></button></div>
+        <a class="screenshot-link" href="assets/captures/projet.png" data-image="projet" aria-label="Agrandir la capture de la fiche projet"><img src="assets/captures/projet.png" width="1440" height="1000" loading="lazy" alt="Vue d’ensemble du projet Refonte du site web, ses indicateurs et sa feuille de route."></a>
+      </div>
+      <p class="capture-note" id="gallery-description">Captures de l’application actuelle avec des données fictives. Les informations et actions visibles dépendent des droits du compte.</p>
+    </div>
+  </section>
 
-<section id="cta" data-screen-label="Appel à l'action" style="background:#101A6E;color:#FFFFFF;padding:96px 20px">
-  <div style="max-width:1140px;margin:0 auto;text-align:center">
-    <h2 data-reveal style="font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;font-size:40px;line-height:1.18;margin:0 0 18px;text-wrap:pretty">Voyez Rationarium sur vos propres projets.</h2>
-    <p data-reveal style="font-size:17px;color:#C9D0E8;margin:0 auto 36px;max-width:560px;text-wrap:pretty">Une démonstration guidée, sur vos cas d'usage, avec vos questions. Sans engagement.</p>
-    <a href="mailto:contact@rationarium.fr?subject=Demande%20de%20d%C3%A9mo" data-reveal data-hovertrans style="display:inline-block;background:#FFFFFF;color:#101A6E;text-decoration:none;font-size:16px;font-weight:600;padding:15px 32px;border-radius:3px" class="hover-23">Demander une démo</a>
-  </div>
-</section>
+  <section class="section container progression" aria-labelledby="progression-titre">
+    <div><p class="eyebrow">03 — Assez simple pour commencer</p><h2 id="progression-titre">Une tâche.<br>Un responsable.<br><em>On avance.</em></h2><p>Partager ce qu’il faut faire, à qui cela revient et où cela en est : vous pouvez commencer là. L’estimation et la déclaration des heures ne sont pas un préalable.</p></div>
+    <div class="progression-levels"><div><span class="level-marker">1</span><div><h3>Nommer, affecter, faire avancer</h3><p>Tâches, responsables, dates et états.</p></div></div><div><span class="level-marker">2</span><div><h3>Structurer les engagements</h3><p>Projets, jalons, dépendances et responsabilités.</p></div></div><div><span class="level-marker">3</span><div><h3>Approfondir quand c’est utile</h3><p>Estimations, temps passé, budgets heures et rapports.</p></div></div></div>
+  </section>
 
-<footer data-screen-label="Pied de page" style="padding:28px 20px;border-top:1px solid #D5D8DE">
-  <div style="max-width:1140px;margin:0 auto;display:flex;justify-content:space-between;font-family:'IBM Plex Sans Condensed',sans-serif;font-size:13px;color:#5B6270">
-    <span>Rationarium — pilotage de projets et de ressources</span>
-    <span>Outil interne · réseau fermé · bilingue FR/EN · conforme RGAA</span>
-  </div>
-</footer>
-</div>
+  <section class="section roles-section" id="roles" aria-labelledby="roles-titre"><span class="historique" id="benefices" aria-hidden="true"></span><div class="container">
+    <div class="section-heading"><p class="eyebrow">04 — Chacun a sa place</p><h2 id="roles-titre">La bonne lecture pour chaque rôle.</h2></div>
+    <div class="role-grid">
+      <article><span class="role-symbol" aria-hidden="true">↗</span><h3>Vous coordonnez l’équipe.</h3><p>Regardez les engagements existants, organisez les permanences et ajustez les priorités. La décision reste la vôtre.</p><a href="#ecrans" data-show-tab="planning">Voir le planning <span aria-hidden="true">→</span></a></article>
+      <article><span class="role-symbol" aria-hidden="true">✓</span><h3>Vous faites avancer le travail.</h3><p>Retrouvez vos tâches et votre semaine dans votre espace personnel. Actualisez l’avancement au fil de la journée.</p><a href="#ecrans" data-show-tab="accueil">Voir l’accueil personnel <span aria-hidden="true">→</span></a></article>
+      <article><span class="role-symbol" aria-hidden="true">≡</span><h3>Vous pilotez plusieurs projets.</h3><p>Consultez leur progression, leurs échéances et leurs jalons. Disposez d’un point de départ commun pour les arbitrages.</p><a href="#ecrans" data-show-tab="projets">Voir le portefeuille <span aria-hidden="true">→</span></a></article>
+    </div>
+  </div></section>
 
+  <section class="section hosting-section" id="hebergement" aria-labelledby="hebergement-titre"><div class="container hosting-grid">
+    <div><p class="eyebrow">05 — Vous gardez la main</p><h2 id="hebergement-titre">Chez vous.<br><em>Vraiment.</em></h2><p>Rationarium s’installe sur votre serveur. Il peut fonctionner sur un réseau fermé, avec ses ressources servies localement.</p><a class="text-link light-link" href="https://github.com/ElegArtech/rationarium/blob/main/docs/installation.md">Consulter le guide d’installation <span aria-hidden="true">↗</span></a></div>
+    <dl class="hosting-facts"><div><dt>Libre, sous licence MIT</dt><dd>Le code source est consultable, modifiable et redistribuable selon les termes de la licence.</dd></div><div><dt>En ligne ou sur réseau fermé</dt><dd>Une installation Docker documentée, et un paquet avec les images pour les serveurs sans Internet.</dd></div><div><dt>Des droits à la bonne échelle</dt><dd>Rôles, permissions et périmètres organisationnels encadrent les lectures et les actions.</dd></div><div><dt>Des données que vous pouvez reprendre</dt><dd>Imports CSV, exports en formats ouverts et outils de sauvegarde et de restauration.</dd></div></dl>
+  </div></section>
+
+  <section class="section container faq-section" aria-labelledby="faq-titre"><div><p class="eyebrow">Quelques réponses avant de commencer</p><h2 id="faq-titre">Est-ce adapté<br>à votre équipe ?</h2></div><div class="faq-list">
+    <details><summary>Rationarium est-il réservé à un secteur d’activité ?</summary><p>Il s’adresse aux équipes qui mènent des projets tout en assurant une activité quotidienne : support, opérations, fonctions transverses, secteur public ou privé. L’organisation se structure en directions, départements et services.</p></details>
+    <details><summary>Faut-il estimer et saisir toutes les heures ?</summary><p>Non. Vous pouvez suivre les tâches, leurs responsables, leurs dates et leur état sans estimation systématique. La clôture permet une validation sans déclaration de temps. Les estimations et le temps passé sont disponibles pour approfondir le suivi.</p></details>
+    <details><summary>Le télétravail est-il considéré comme une absence ?</summary><p>Non. C’est un lieu de travail. Il peut coexister avec une tâche de projet ; les activités qui demandent une présence physique ont leurs propres conditions d’éligibilité.</p></details>
+    <details><summary>Comment démarrer avec une nouvelle équipe ?</summary><p>L’installation prépare le premier administrateur. Vous définissez ensuite votre organisation, les utilisateurs, leurs droits et les paramètres de planning. Vous pouvez alors créer vos projets et vos premières tâches. Une instance neuve ne contient pas de données de démonstration.</p></details>
+    <details><summary>Quelle version peut-on essayer aujourd’hui ?</summary><p>Les versions publiées et leurs notes de mise à jour sont disponibles sur GitHub. Le kit fourni vise un serveur Linux x86-64 avec Docker et Docker Compose. <a href="https://github.com/ElegArtech/rationarium/releases/latest">Lire les notes de version.</a></p></details>
+    <details id="maquettes"><summary>Comment le produit a-t-il évolué ?</summary><p>Les premières maquettes permettent de comparer les choix d’interface avec la version actuelle. Explorez le <a href="mockups/planning-semaine.html">planning</a>, le <a href="mockups/portefeuille-projets.html">portefeuille</a>, la <a href="mockups/projet-vue-ensemble.html">fiche projet</a>, le <a href="mockups/projet-gantt.html">diagramme de Gantt</a> et les <a href="mockups/rapports-analytics.html">rapports</a>.</p></details>
+    <details><summary>Qu’en est-il des langues et de l’accessibilité ?</summary><p>L’application propose le français et l’anglais, un thème clair et un thème sombre. L’accessibilité fait l’objet de contrôles automatisés et de parcours clavier ; la conformité RGAA n’est pas déclarée.</p></details>
+  </div></section>
+
+  <section class="section start-section" id="commencer" aria-labelledby="commencer-titre"><span class="historique" id="cta" aria-hidden="true"></span><div class="container start-inner"><div><p class="eyebrow">À vous de jouer</p><h2 id="commencer-titre">Et si on regardait<br><em>votre semaine ?</em></h2><p>Explorez Rationarium, échangeons sur votre usage ou installez-le pour l’évaluer avec votre équipe.</p></div><div class="start-actions"><a class="button" href="mailto:contact@alexandre-berge.fr?subject=D%C3%A9couvrir%20Rationarium">Échanger sur votre équipe <span aria-hidden="true">↗</span></a><a class="button button-outline" href="https://github.com/ElegArtech/rationarium/releases/latest">Voir la dernière version <span aria-hidden="true">↓</span></a><span>Logiciel libre · Licence MIT</span></div></div></section>
+</main>
+<footer class="site-footer"><div class="container"><div><a class="brand" href="#"><img src="assets/logo.png" width="32" height="32" alt=""><span>rationarium<span class="brand-dot">.</span></span></a><p>Une seule semaine. Une vue commune.</p></div><nav aria-label="Ressources"><a href="https://github.com/ElegArtech/rationarium">Code source</a><a href="https://github.com/ElegArtech/rationarium/blob/main/docs/utilisation.md">Guide d’utilisation</a><a href="https://github.com/ElegArtech/rationarium/blob/main/LICENSE">Licence MIT</a><a href="../portfolio/#applications">Retour au portfolio</a><a href="../">Alexandre Berge · ElegArtech</a></nav></div></footer>
+<dialog id="capture-dialog" aria-labelledby="capture-titre"><div class="dialog-toolbar"><h2 id="capture-titre">Aperçu de Rationarium</h2><button type="button" id="fermer-capture" autofocus>Fermer <span aria-hidden="true">×</span></button></div><div class="dialog-image-wrap" tabindex="0" role="region" aria-label="Capture agrandie, défilement possible"><img id="capture-image" src="assets/captures/planning.png" width="1440" height="1000" alt=""></div><p>Application actuelle · Données fictives</p></dialog>
 </body>
 </html>
