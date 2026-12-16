@@ -97,6 +97,7 @@ def check_documents():
                 errors.append(f"{path.relative_to(ROOT)} : {error}")
 
     required = (
+        "rationarium/assets/fonts/OFL-IBM-Plex.txt", "rationarium/assets/fonts/OFL-Archivo.txt",
         "LICENSE", "LICENSING.md", "THIRD_PARTY_NOTICES.md",
         "fonts/OFL-IBM-Plex.txt", "codicillus/fonts/OFL-Archivo.txt",
         "codicillus/fonts/OFL-Literata.txt", "codicillus/fonts/OFL-JetBrains-Mono.txt",

@@ -51,11 +51,12 @@ de tests visuels.
 ## Mettre à jour les ressources
 
 - Conserver la cohérence entre le texte du CV, le PDF et les métadonnées publiques.
+- Vérifier les liens entre le CV, les cas du portfolio et les deux PDF publics.
 - Préserver les identifiants des fiches déjà accessibles par un lien à fragment.
 - Pour ajouter ou remplacer une police, une bibliothèque ou une image tierce,
   vérifier sa provenance et conserver les notices applicables. Mettre à jour
   [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- La galerie Rationarium utilise `rationarium/gallery.js` et `gallery.css`, sans
+- La vitrine Rationarium utilise `rationarium/site.js` et `socle.css`, sans
   runtime tiers. Vérifier les quatre sélecteurs d’écran après une modification.
 - Les contributions au code et à sa documentation technique sont proposées sous
   la licence MIT du projet. Le [périmètre](LICENSING.md) exclut les contenus

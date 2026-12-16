@@ -25,9 +25,9 @@ Conserver la source et la version lors du prochain remplacement des polices.
 
 ## Services distants
 
-Les pages de `rationarium/` et de `rationarium/mockups/` chargent les familles
+Les anciennes maquettes dans `rationarium/mockups/` chargent les familles
 IBM Plex via Google Fonts (`fonts.googleapis.com` et `fonts.gstatic.com`).
-Les pages principales du CV et de Codicillus utilisent des polices locales.
+Le CV, le portfolio et les vitrines utilisent des polices locales. Rationarium embarque [IBM Plex](rationarium/assets/fonts/OFL-IBM-Plex.txt) et [Archivo](rationarium/assets/fonts/OFL-Archivo.txt) sous SIL OFL 1.1.
 
 ## Ancienne dépendance retirée
 
@@ -36,9 +36,9 @@ La galerie Rationarium utilisait auparavant `support.js`, un runtime généré
 Aucune licence explicite de ce runtime n’a été retrouvée dans le dépôt ou
 les exports locaux examinés.
 
-Cette dépendance a été supprimée le 19 septembre 2026. La galerie est désormais
+Cette dépendance a été supprimée le 19 septembre 2026. La vitrine est désormais
 implémentée en HTML, CSS et JavaScript natifs dans `rationarium/index.html`,
-`gallery.css` et `gallery.js`. React, React DOM et les chargements conditionnels
+`socle.css` et `site.js`. React, React DOM et les chargements conditionnels
 unpkg/Babel ont également été retirés, car plus aucune page n’en dépend.
 
 Les versions historiques de `support.js` restent dans l’historique Git et ne
