@@ -2,6 +2,7 @@
 
 [Consulter le CV](https://alexandre-berge.fr) ·
 [Télécharger le PDF](assets/cv-alexandre-berge.pdf) ·
+[Réalisations](portfolio/) · [Portfolio IA](assets/portfolio-alexandre-berge.pdf) ·
 [Contribuer](CONTRIBUTING.md) ·
 [Licence MIT et périmètre](LICENSING.md) ·
 [Crédits et licences des composants](THIRD_PARTY_NOTICES.md)
@@ -22,10 +23,11 @@ Le choix entre les vues graphe et liste est mémorisé dans le navigateur via
 | --- | --- | --- |
 | `/` | CV interactif, vue liste et impression | Polices IBM Plex locales, sans framework |
 | `/codicillus/` | Présentation et visite interactive de Codicillus | Scripts, images et polices locales |
-| `/rationarium/` | Galerie de maquettes Rationarium | JavaScript natif local ; polices Google Fonts distantes |
+| `/portfolio/` | Études de cas et liens vers les fiches du CV | HTML, CSS, images et polices locales |
+| `/rationarium/` | Présentation du produit et démonstration | Scripts, images et polices locales |
 | `/rationarium/mockups/` | Écrans de démonstration autonomes | Polices Google Fonts distantes |
 
-La galerie Rationarium porte une directive `noindex, nofollow` et son répertoire
+La présentation de Rationarium porte une directive `noindex, nofollow` et son répertoire
 est exclu dans `robots.txt`. Cela ne constitue pas une restriction d’accès : les
 fichiers publiés restent publics.
 
@@ -45,10 +47,11 @@ Ouvrir ensuite [le CV](http://localhost:8000/),
 
 ```text
 index.html                 contenu, styles et graphe du CV
-assets/                    CV PDF, portraits et image de partage
+assets/                    CV et portfolio IA en PDF, portraits et image de partage
 fonts/                     IBM Plex et sa licence OFL
 codicillus/                présentation, visite, visualisations et ressources
-rationarium/               galerie native et maquettes de démonstration
+rationarium/               vitrine interactive et maquettes historiques
+portfolio/                 études de cas, illustrations et liens vers le CV
 scripts/check-site.py      validation du graphe, des liens et des licences
 .github/workflows/site.yml validation puis publication sur GitHub Pages
 .github/dependabot.yml     suivi mensuel des versions des actions GitHub

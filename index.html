@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alexandre Berge — Directeur de programme, transformation SI et IA</title>
-<meta name="description" content="CV en ligne d'Alexandre Berge, présenté sous forme de graphe : dix-huit ans de management dans la protection sociale, dont douze en opérations métier avant la bascule vers la direction des systèmes d'information. Parcours, réalisations, compétences, formation et publications, reliés par leurs filiations réelles.">
+<meta name="description" content="Alexandre Berge, directeur de programme. Dix-huit ans de management dans la protection sociale. Transformation SI, gouvernance de l’IA, formation et réalisations.">
 <meta name="author" content="Alexandre Berge">
 <meta name="theme-color" content="#E7E4DB">
 <link rel="canonical" href="https://alexandre-berge.fr/">
@@ -121,7 +121,7 @@ body.niveau3 .identite{flex-basis:0;min-width:0;opacity:0;padding-right:0;border
 .metriques{margin:4px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:1px 18px}
 .metriques div{padding-top:9px;border-top:1px solid rgba(23,25,27,.14)}
 .metriques dt{font-family:var(--mono);font-size:18px;color:var(--ink)}
-.metriques dd{margin:2px 0 10px;font-size:11px;line-height:1.4;color:var(--ink-faint)}
+.metriques dd{margin:2px 0 10px;font-size:11px;line-height:1.4;color:#69665f}
 .liens{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px 16px}
 .liens a{font-size:12px;color:var(--ink-soft);text-decoration:none;border-bottom:1px solid rgba(23,25,27,.25);padding-bottom:2px}
 .liens a:hover{color:var(--sanguine);border-bottom-color:var(--sanguine)}
@@ -182,7 +182,32 @@ svg#scene text{-webkit-user-select:none;user-select:none}
 .efface{opacity:0!important;pointer-events:none}
 .muet text{opacity:0}
 .noeud text{transition:opacity .35s ease}
-.petit .noeud text{transform:scale(1.5)}
+/* Sur téléphone, les sept entrées précèdent les fiches de chaque branche. */
+.petit .secondaire,.petit .rameau,.petit .transversale{display:none}
+.petit .etiq-majeur{font-size:13px;letter-spacing:.085em}
+.petit .noeud text,.noeud.proche text{paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.liens a.explorer,.fiche .actions a[href^="portfolio/"]{color:var(--sanguine);font-weight:500}
+.fiche .meta,.fiche .familles{color:#69665f}
+.suivantes{display:flex;justify-content:space-between;gap:12px;margin:20px 0;padding-top:16px;border-top:1px solid var(--trait)}
+.suivantes a{max-width:49%;color:var(--bleu);font-size:13px;text-decoration:none}
+.suivantes a:last-child{text-align:right}
+.suivantes a:hover{text-decoration:underline}
+@media(min-width:1080px) and (max-height:730px){.identite{gap:10px;overflow-y:auto}.identite .portrait{min-height:90px}}
+@media(max-width:1079px){body.js.mode-graphe main{min-height:0}.panneau.visible{overflow:auto}}
+@media(max-width:1079px) and (max-height:620px){
+ body.js.mode-graphe .page{flex-direction:row;align-items:center;padding-top:0}
+ body.js.mode-graphe .identite{flex-basis:34%;border-bottom:none;max-height:100%;overflow:auto}
+ body.js.mode-graphe main{height:100%}
+ body.js.mode-graphe footer{display:none}
+}
+@media(max-width:560px) and (max-height:620px){
+ body.js.mode-graphe .page{flex-direction:column;align-items:stretch}
+ body.js.mode-graphe .identite{flex-basis:auto;gap:5px}
+ body.js.mode-graphe .identite br{display:none}
+ body.js.mode-graphe .identite br::after{content:' '}
+ body.js.mode-graphe .identite h1{font-size:22px}
+ body.js.mode-graphe .identite .fonction:not(.sq){display:none}
+}
 .noeud.actif .disque-sous{fill:var(--sanguine);stroke:var(--sanguine)}
 .noeud:focus{outline:none}
 body.clavier .noeud:focus .anneau{stroke:var(--bleu);stroke-opacity:1;stroke-width:2}
@@ -206,12 +231,12 @@ body.clavier .noeud:focus .disque-sous{stroke:var(--bleu);stroke-width:2}
 .fiche{padding:14px 0 16px;border-top:1px solid var(--trait);transition:background .4s ease}
 .fiche.vise{background:rgba(156,74,49,.07)}
 .fiche h3{margin:0;font-size:14px;font-weight:500;line-height:1.45}
-.fiche .meta{margin:3px 0 8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-faint)}
+.fiche .meta{margin:3px 0 8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:#69665f}
 .fiche ul{margin:0;padding-left:16px}
 .fiche li{font-size:13px;line-height:1.6;color:var(--ink-soft);margin-bottom:4px;max-width:66ch}
 .fiche li a{color:var(--sanguine);text-decoration:none;border-bottom:1px solid rgba(156,74,49,.4)}
 .fiche li a:hover{border-bottom-color:var(--sanguine)}
-.fiche .familles{margin:0 0 8px;font-size:11.5px;color:var(--ink-faint);font-style:italic}
+.fiche .familles{margin:0 0 8px;font-size:11.5px;color:#69665f;font-style:italic}
 .fiche .actions{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:10px 18px}
 .fiche .actions a{font-size:13px;color:var(--ink-soft);text-decoration:none;border-bottom:1px solid rgba(23,25,27,.25);padding-bottom:2px}
 .fiche .actions a:hover{color:var(--sanguine);border-bottom-color:var(--sanguine)}
@@ -265,11 +290,16 @@ footer{
   body.js.mode-graphe .accroche,body.js.mode-graphe .metriques,body.js.mode-graphe .portrait{display:none}
   main{flex:1;min-height:46vh}
   .panneau{
-    position:fixed;inset:0;left:0;z-index:20;border-left:0;
+    position:fixed;inset:45px 0 0;left:0;z-index:20;border-left:0;
     background:var(--paper);background-image:radial-gradient(120% 90% at 50% 0%,#EFEDE6 0%,var(--paper) 45%,var(--paper-deep) 100%);
     padding:14px 20px calc(18px + env(safe-area-inset-bottom));transform:translateY(16px);
   }
   .panneau-corps{padding-right:0}
+  .panneau .fiche li,.panneau .contexte,.panneau .chapeau,.panneau .fiche .actions a,.suivantes a{font-size:15px}
+  .panneau .fiche h3{font-size:17px}
+  .panneau .bloc h4{font-size:14px}
+  .panneau button{min-height:36px}
+  body:has(.panneau.visible) .bandeau{background:#efede6}
   footer{padding:6px 20px 14px}
   #etat{text-align:left}
   .contenu{padding-left:20px;padding-right:20px}
@@ -283,12 +313,24 @@ footer{
   .noeud,.arete,.transversale,.sq,.panneau,.identite,.bague{transition:none!important}
 }
 @media print{
-  .appli,.bandeau,footer{display:none!important}
-  body{background:#fff;font-size:11pt}
-  .contenu{display:block!important;max-width:none;padding:0}
-  .contenu .detail{display:block!important}
-  .deplier,.evitement{display:none!important}
-  .page-noeud{break-inside:avoid}
+  @page{margin:16mm}
+  body,body.js.mode-graphe,body.js.mode-graphe .appli,.appli{height:auto;min-height:0;overflow:visible;background:#fff;font-size:10pt;display:block}
+  .bandeau,main,footer,.fantome,.portrait,.metriques,.deplier,.evitement,.actions,.liens,.suivantes,.etat{display:none!important}
+  .page,.identite,.contenu{display:block!important;max-width:none!important;width:auto!important;max-height:none!important;margin:0!important;padding:0!important;border:none!important;overflow:visible!important}
+  .identite h1{font-size:23pt}
+  .identite br{display:none}
+  .identite .sq{opacity:1!important;transform:none!important}
+  .identite::after{content:"alexandre-berge.fr  ·  contact@alexandre-berge.fr";font-size:10pt}
+  .contenu .detail{display:block!important;padding:0}
+  .fiche:has(.detail) .resume{display:none}
+  .contenu .page-noeud,.contenu .fiche{break-inside:auto;padding-block:4pt;margin:0}
+  .contenu .fiche li,.contenu .contexte,.contenu .chapeau{font-size:9.5pt;line-height:1.35;max-width:none;margin-bottom:3pt}
+  .contenu .bloc,.contenu .fiche .meta{margin-bottom:5pt}
+  .contenu #contact{break-inside:avoid}
+  .contenu .fiche.vise{box-shadow:none;background:none}
+  .bloc,li{break-inside:avoid}
+  h2,h3,h4,.meta,.chapeau{break-after:avoid}
+  .page-noeud h2{font-size:18pt}
 }
 html.avant .sq{opacity:0;transform:translateY(9px)}
 </style>
@@ -320,19 +362,20 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
   <div class="page">
     <aside class="identite">
       <div class="fantome" aria-hidden="true">Berge</div>
-      <h1 class="sq" data-seq="1">Alexandre<br>Berge</h1>
+      <h1 class="sq" data-seq="1">Alexandre<br> Berge</h1>
       <p class="fonction sq" data-seq="2">Directeur de programme · Transformation SI · Management de transition</p>
       <p class="fonction">Disponible</p>
-      <p class="accroche sq" data-seq="3">Dix-huit ans de management dans la protection sociale, dont douze en opérations métier avant la bascule vers la direction des systèmes d'information. Un même fil depuis le début : concevoir les instruments qui rendent une activité lisible.</p>
+      <p class="accroche sq" data-seq="3">Dix-huit ans de management dans la protection sociale, dont douze en opérations métier avant la bascule vers la direction des systèmes d'information. J’ai piloté des transformations multi-sites et accompagné les équipes dans l’adoption de l’IA, de la première expérimentation à la formation des utilisateurs.</p>
       <dl class="metriques sq" data-seq="4">
         <div><dt>18 ans</dt><dd>de management</dd></div>
         <div><dt>6 ans</dt><dd>de direction informatique</dd></div>
       </dl>
       <ul class="liens sq" data-seq="5">
         <li><a href="assets/cv-alexandre-berge.pdf" download="CV_Alexandre-Berge.pdf">Télécharger le CV</a></li>
+        <li><a class="explorer" href="portfolio/">Explorer mes réalisations</a></li>
         <li><a href="https://www.linkedin.com/in/bergealexandre" rel="me noopener">LinkedIn</a></li>
         <li><a href="https://communs-numeriques.fr" rel="me noopener">communs-numeriques.fr</a></li>
-        <li><a href="https://elegartech.substack.com" rel="me noopener">ElegArtech</a></li>
+        <li><a href="https://elegartech.fr/" rel="me noopener">ElegArtech</a></li>
       </ul>
       <div class="portrait sq" data-seq="6">
         <img src="assets/portrait-alexandre-berge.webp" width="1100" height="1100" alt="Portrait d'Alexandre Berge" loading="lazy" decoding="async">
@@ -361,7 +404,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Direction de quatre services : développement, support, infrastructure, correspondants fonctionnels et data.</li>
           <li>Trois outils internes livrés en six mois, dont le pilotage du helpdesk.</li>
           <li>Backlog du helpdesk ramené de 775 à moins de 80 tickets en trois mois.</li>
-          <li>Gouvernance IA à trois niveaux et roadmap DSI 2026.</li>
+          <li>Stratégie IA, formation des équipes, gouvernance à trois niveaux et feuille de route 2026.</li>
         </ul>
         <div class="detail">
           <p class="contexte">Direction d'un département de quarante-cinq personnes réparties en quatre services, encadrées par l'intermédiaire de leurs quatre responsables, sur un parc de mille quatre cents postes. Prise de fonction marquée par la structuration de la gouvernance et par l'accélération de la production applicative.</p>
@@ -379,7 +422,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
             <li>Définition de la stratégie IA du département, avec cadrage des cas d'usage métiers et mutualisation inter-organismes.</li>
             <li>Gouvernance à trois niveaux : comité stratégique, comité de priorisation décisionnaire, réseau de référents IA en service métier.</li>
             <li>Ateliers d'acculturation auprès d'une cinquantaine de collaborateurs sur cinq services, avec effet observé sur la proposition de projets et le prototypage.</li>
-            <li>Projet de chatbot d'assistance documentaire en RAG, avancé et non finalisé.</li>
+            <li>Essais de modèles locaux pour un assistant documentaire en RAG, resté au stade expérimental.</li>
           </ul></section>
           <section class="bloc"><h4>Support et infrastructure</h4><ul>
             <li>8 000 tickets par an, niveau 1 assuré par le service support, niveau 2 réparti entre les équipes expertes : infrastructure, développement, consultants fonctionnels.</li>
@@ -449,7 +492,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
         <h3>Responsable informatique et pôle appui au pilotage</h3>
         <p class="meta">CPAM de la Charente · 2020 – 2024 · 10 collaborateurs en direct · 400 postes</p>
         <ul class="resume">
-          <li>Conception et déploiement de depotdoc.fr, utilisé par plus de 20 % du réseau des CPAM sans obligation d'usage.</li>
+          <li>Lancement et pilotage de depotdoc.fr, utilisé par plus de 20 % du réseau des CPAM sans obligation d'usage.</li>
           <li>Comptes rendus de conseil d'administration assistés par IA : délai ramené de trois semaines à trois jours.</li>
           <li>Support à trois niveaux, avec un réseau de référents numériques assurant le relais de proximité : plus de 90 % des incidents critiques traités en moins de vingt-quatre heures.</li>
         </ul>
@@ -472,7 +515,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
             <li>Migration du parc complet de Windows 7 vers Windows 10.</li>
           </ul></section>
           <section class="bloc"><h4>depotdoc.fr</h4><ul>
-            <li>Conception et déploiement de bout en bout d'une plateforme de dépôt de documents et d'envoi de formulaires, ouverte aux assurés, aux entreprises, aux partenaires et aux professionnels de santé.</li>
+            <li>Lancement et pilotage d’une plateforme de dépôt de documents et d'envoi de formulaires, ouverte aux assurés, aux entreprises, aux partenaires et aux professionnels de santé.</li>
             <li>Déploiement à l'échelle nationale en instances dédiées, une par organisme : plus de 20 % du réseau des CPAM utilisateur, sans aucune obligation d'usage, la plateforme restant éditée et hébergée par la CPAM de la Charente.</li>
             <li>Trente mille utilisations par mois et réduction de moitié des flux papier.</li>
             <li>Exploitation assurée pour l'ensemble des caisses utilisatrices : supervision des instances, communication d'incident et de maintenance, mesure d'audience auto-hébergée sans traceur tiers. Le service est toujours en production.</li>
@@ -480,7 +523,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <section class="bloc"><h4>Innovation IA</h4><ul>
             <li>Rédaction des comptes rendus de conseil d'administration assistée par IA, institutionnalisée après validation de la direction : délai ramené de trois semaines à trois jours, premier jet en trois heures.</li>
             <li>Ce POC est devenu le fondement de la stratégie IA déployée sur les postes suivants.</li>
-            <li>Mise en œuvre d'une IA interne en RAG sur base de données graphe.</li>
+            <li>Expérimentation d’un assistant documentaire en RAG sur une base de graphes Neo4j.</li>
             <li>Acculturation d'une trentaine de cadres, portée par la direction, en groupes de dix au maximum : synthèses, supports de présentation, exploitation de données.</li>
             <li>Intégration de l'assistance IA au développement dans l'équipe.</li>
           </ul></section>
@@ -549,7 +592,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           </ul></section>
           <section class="bloc"><h4>Diffusion au-delà du périmètre</h4><ul>
             <li>Outil de suivi qualité de la liquidation retraite repris par onze agences et environ cent quatre-vingts collaborateurs, sans autorité hiérarchique sur elles.</li>
-            <li>Guide du manager des structures retraite, déployé sur l'ensemble de l'organisme.</li>
+            <li>Guide du manager des structures retraite, adopté par 70 % des managers deux mois après sa diffusion.</li>
           </ul></section>
         </div>
       </article>
@@ -583,7 +626,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
 
     <section class="page-noeud" id="realisations" data-icone="tools" aria-labelledby="t-realisations">
       <h2 id="t-realisations">Réalisations</h2>
-      <p class="chapeau">Des outils conçus, mis en production et repris ailleurs, et un programme de transformation conduit. Chacun est né dans un poste précis.</p>
+      <p class="chapeau">De la production métier à la direction informatique, retrouvez les projets que j’ai menés, leurs résultats et les limites rencontrées.</p>
 
       <article class="fiche" id="r-fusion">
         <h3>Programme — Fusion régionale DRSM vers CPAM</h3>
@@ -593,6 +636,11 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Conduit en contexte d'absorption, la disparition des DRSM étant actée dès la prise de poste.</li>
           <li>Accompagnement des équipes sur toute la durée du mandat, avec maintien du niveau de service.</li>
         </ul>
+        <div class="detail">
+          <section class="bloc"><h4>Mon rôle</h4><p class="contexte">J’ai piloté le volet informatique du transfert de la DRSM Île-de-France vers huit caisses. Les équipes devaient connaître leurs futures activités et pouvoir continuer à travailler le jour de la bascule.</p></section>
+          <section class="bloc"><h4>Le résultat</h4><p class="contexte">Nous avons migré 1 155 postes sans interruption de service. L’outil de suivi des campagnes utilisé pour cette opération a ensuite été repris dans les Hauts-de-Seine.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#fusion">Voir l’étude de cas →</a></li><li><a href="#r-campagnes">Suivi des déploiements</a></li></ul>
       </article>
 
       <article class="fiche" id="r-depotdoc">
@@ -605,6 +653,12 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Éditée et hébergée par la CPAM de la Charente, toujours en production aujourd'hui.</li>
         </ul>
         <ul class="actions"><li><a href="https://depotdoc.fr" rel="noopener">Ouvrir depotdoc.fr</a></li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Mon rôle</h4><p class="contexte">J’ai initié, défini et piloté le projet en Charente. L’enjeu était de permettre aux assurés, entreprises, partenaires et professionnels de santé de transmettre leurs pièces sans envoi postal.</p></section>
+          <section class="bloc"><h4>Un service partagé</h4><p class="contexte">Chaque organisme disposait d’une instance dédiée. La Charente assurait l’hébergement, la supervision et la communication lors des incidents et des maintenances.</p></section>
+          <section class="bloc"><h4>Adoption</h4><p class="contexte">Plus de 20 % du réseau des CPAM a adopté le service sans obligation d’usage. La plateforme a atteint 30 000 utilisations par mois et les flux papier ont diminué de moitié.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#depotdoc">Voir l’étude de cas →</a></li></ul>
       </article>
 
 
@@ -615,6 +669,11 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Éprouvé lors de la migration régionale de 1 155 postes.</li>
           <li>Repris et reconstruit à la CPAM des Hauts-de-Seine.</li>
         </ul>
+        <div class="detail">
+          <section class="bloc"><h4>Suivre une migration</h4><p class="contexte">À la DRSM, cet outil de gestion des campagnes a été utilisé pendant le transfert de 1 155 postes vers huit caisses.</p></section>
+          <section class="bloc"><h4>Réemploi</h4><p class="contexte">Dans les Hauts-de-Seine, la première version a servi d’expression de besoin. L’analyse fonctionnelle et les choix techniques ont été repris avant la reconstruction de l’application.</p></section>
+        </div>
+        <ul class="actions"><li><a href="#r-fusion">La fusion régionale</a></li></ul>
       </article>
 
       <article class="fiche" id="r-helpdesk">
@@ -625,17 +684,55 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Indicateurs exposés : prise en charge, solde, délai de résolution, taux de résolution en niveau 1…</li>
           <li>Conception, développement et mise en production assurés en interne.</li>
         </ul>
+        <div class="detail">
+          <section class="bloc"><h4>Mon rôle</h4><p class="contexte">Dans les Hauts-de-Seine, j’ai dirigé le département qui a mis cette application en production. Les responsables pouvaient suivre la prise en charge, les délais de résolution et la part traitée dès le premier niveau.</p></section>
+          <section class="bloc"><h4>Un chantier d’organisation</h4><p class="contexte">La réorganisation du support a ramené le stock de 775 à moins de 80 tickets en trois mois. L’application permettait de suivre cette activité.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#pilotage">Voir l’étude de cas →</a></li></ul>
+      </article>
+
+      <article class="fiche" id="r-cr-ca">
+        <h3>Comptes rendus du conseil d’administration</h3>
+        <p class="meta">CPAM de la Charente · 2023</p>
+        <ul class="resume"><li>Rédaction assistée par IA. Délai ramené de trois semaines à trois jours.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Mon intervention</h4><p class="contexte">J’ai conçu et expérimenté une suite de consignes adaptées à chaque type de réunion. Après enregistrement et transcription, un premier jet était disponible en trois heures.</p></section>
+          <section class="bloc"><h4>Transmettre la méthode</h4><p class="contexte">La secrétaire de direction retrouvait les consignes dans la base documentaire. Elle relisait le projet, demandait les reprises nécessaires et le soumettait à validation. La direction a adopté cette méthode.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#comptes-rendus">Voir l’étude de cas →</a></li></ul>
+      </article>
+
+      <article class="fiche" id="r-gouvernance-ia">
+        <h3>Gouvernance et adoption de l’IA</h3>
+        <p class="meta">CPAM des Hauts-de-Seine · 2026</p>
+        <ul class="resume"><li>Une stratégie départementale et trois niveaux de décision et de relais.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Mon rôle</h4><p class="contexte">J’ai défini la stratégie IA du département et organisé la remontée des besoins par les référents métier. Un comité de priorisation décidait des projets à instruire et un comité stratégique fixait les orientations.</p></section>
+          <section class="bloc"><h4>Applications</h4><p class="contexte">J’ai déployé des abonnements Claude Pro pour aider au développement, à la rédaction des cahiers des charges et à la préparation des tests unitaires.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#gouvernance">Voir l’étude de cas →</a></li><li><a href="#r-ateliers">Les ateliers</a></li></ul>
+      </article>
+
+      <article class="fiche" id="r-ateliers">
+        <h3>Ateliers d’IA générative</h3>
+        <p class="meta">Trois organismes de l’Assurance Maladie</p>
+        <ul class="resume"><li>Plus de dix séances de deux heures que j’ai conçues et animées auprès de publics métier et techniques.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Les publics</h4><p class="contexte">Une trentaine de cadres en Charente, une quinzaine de collaborateurs à la DRSM Île-de-France et une cinquantaine de personnes dans cinq services des Hauts-de-Seine.</p></section>
+          <section class="bloc"><h4>En séance</h4><p class="contexte">Après un exercice commun de synthèse, chacun passait à son cas. J’accompagnais par exemple la préparation d’un projet de partenariat avec un centre de santé. Je reprenais le guide après chaque séance en fonction des questions posées.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#formation">Découvrir la méthode →</a></li><li><a href="#c-transmission">Formation et transmission</a></li></ul>
       </article>
 
       <article class="fiche" id="r-ia-interne">
-        <h3>IA interne</h3>
-        <p class="meta">Née à la CPAM de la Charente</p>
-        <ul class="resume">
-          <li>Mise en œuvre d'une IA interne en RAG sur base de données graphe.</li>
-          <li>Premier cas d'usage : la rédaction des comptes rendus de conseil d'administration, institutionnalisée après validation de la direction — trois semaines ramenées à trois jours, premier jet en trois heures.</li>
-          <li>Ce cas d'usage a fondé la stratégie IA déployée sur les postes suivants.</li>
-          <li>Intégration de l'assistance IA au développement dans l'équipe.</li>
-        </ul>
+        <h3>Assistance documentaire et IA locale</h3>
+        <p class="meta">Charente et Hauts-de-Seine</p>
+        <ul class="resume"><li>Deux expérimentations sur les conditions d’exploitation de modèles locaux.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>En Charente</h4><p class="contexte">Nous avons relié la documentation de résolution des tickets à une base de graphes Neo4j et à des modèles locaux exécutés avec Ollama. Le prototype a été essayé par les utilisateurs du support. Au-delà d’une dizaine de personnes, la capacité de calcul devenait une limite.</p></section>
+          <section class="bloc"><h4>Dans les Hauts-de-Seine</h4><p class="contexte">Les essais de petits modèles sur les serveurs disponibles n’ont pas donné les performances attendues. L’assistant documentaire est resté au stade expérimental.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#local">Voir l’étude de cas →</a></li></ul>
       </article>
 
       <article class="fiche" id="r-instruments">
@@ -646,16 +743,21 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Suivi qualité de la liquidation retraite sur onze agences.</li>
           <li>Tableaux de bord individuels en agence, puis outils de pilotage IT.</li>
         </ul>
+        <div class="detail">
+          <section class="bloc"><h4>Du courrier à la retraite</h4><p class="contexte">En logistique, j’ai rapproché les volumes traités des moyens disponibles. À la CARSAT, l’outil de suivi de la qualité de liquidation a été repris par onze agences, soit environ 180 collaborateurs.</p></section>
+          <section class="bloc"><h4>En agence</h4><p class="contexte">À Cognac, les tableaux de bord individuels étaient accessibles à chaque agent et à son encadrement pour repérer les écarts et prendre l’initiative de les corriger.</p></section>
+        </div>
+        <ul class="actions"><li><a href="#p-carsat">Expérience à la CARSAT</a></li><li><a href="portfolio/#pilotage">Voir l’étude de cas →</a></li></ul>
       </article>
     </section>
 
     <section class="page-noeud" id="competences" data-icone="stack" aria-labelledby="t-competences">
       <h2 id="t-competences">Compétences</h2>
-      <p class="chapeau">Les compétences sont rattachées aux postes où elles se sont construites puis exercées. Les familles du CV sont indiquées sous chaque intitulé.</p>
+      <p class="chapeau">Chaque compétence renvoie aux postes ou aux projets dans lesquels je l’ai exercée.</p>
 
       <article class="fiche" id="c-gouvernance">
         <h3>Direction, gouvernance et conduite du changement</h3>
-        <p class="meta">Exercées sur chaque poste de management · nourries par les masters MSIC et DTSE</p>
+        <p class="meta">Exercées sur chaque poste de management · nourries par les masters MSIC et DSTE</p>
         <p class="familles">Familles : direction et gouvernance ; transformation et conduite du changement ; droit social.</p>
         <ul class="resume">
           <li>Direction de programme, management de transition, vision produit.</li>
@@ -679,13 +781,31 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
 
       <article class="fiche" id="c-ia">
         <h3>Intelligence artificielle</h3>
-        <p class="meta">Née à la CPAM de la Charente · exercée à la DRSM et à la CPAM 92</p>
+        <p class="meta">Assurance Maladie et projets personnels</p>
         <p class="familles">Famille : intelligence artificielle.</p>
         <ul class="resume">
           <li>Stratégie IA, gouvernance des usages à plusieurs niveaux, réseau de référents internes.</li>
           <li>Cadrage des cas d'usage métiers, acculturation et formation par cas d'usage.</li>
-          <li>IA générative, RAG, LLM, prompt engineering, développement assisté par IA.</li>
+          <li>Modèles locaux, recherche documentaire, orchestration d’agents et création visuelle.</li>
         </ul>
+        <div class="detail">
+          <section class="bloc"><h4>Choisir et encadrer</h4><p class="contexte">J’évalue la valeur du cas d’usage, les données en jeu et le coût de la vérification. Dans les Hauts-de-Seine, j’ai structuré la gouvernance et le réseau de référents.</p></section>
+          <section class="bloc"><h4>Former</h4><p class="contexte">J’ai conçu et animé des ateliers sur ChatGPT, Claude, Mistral et Gemini, à partir des situations de travail des participants.</p></section>
+          <section class="bloc"><h4>Architecture et agents</h4><p class="contexte">J’ai expérimenté la recherche documentaire sur des modèles locaux et organisé le travail d’agents pour préparer des réponses, avec validation humaine avant tout envoi.</p></section>
+          <section class="bloc"><h4>Produire</h4><p class="contexte">Je coordonne des agents de développement avec Claude Code et Codex. J’explore aussi la création visuelle avec Midjourney et le montage avec HyperFrames.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#ia">Parcourir les cas IA →</a></li><li><a href="#r-ateliers">Ateliers</a></li><li><a href="#dev-assistant">Assistant personnel</a></li></ul>
+      </article>
+
+      <article class="fiche" id="c-transmission">
+        <h3>Formation et transmission</h3>
+        <p class="meta">Encadrement, ateliers et accompagnement individuel</p>
+        <ul class="resume"><li>Faire travailler chacun sur une situation qu’il devra savoir traiter seul.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Des relais dans les équipes</h4><p class="contexte">À la CARSAT, j’ai rédigé un guide adopté par 70 % des managers en deux mois. En Charente, j’ai organisé un réseau d’une trentaine de référents numériques.</p></section>
+          <section class="bloc"><h4>Des exercices réutilisables</h4><p class="contexte">J’adapte les exercices au niveau et au métier des participants. Une séance individuelle consacrée au relevé d’affirmations sur des pages web a donné lieu à un guide de vérification par sondage.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#formation">Voir l’étude de cas →</a></li><li><a href="#r-ateliers">Ateliers collectifs</a></li></ul>
       </article>
 
       <article class="fiche" id="c-technique">
@@ -766,9 +886,27 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
         <h3>Master 2 Executive MSIC</h3>
         <p class="meta">Université Paris 1 Panthéon-Sorbonne · 2024 – 2025</p>
         <ul class="resume">
-          <li>Management des systèmes d'information et des connaissances.</li>
+          <li>Formation executive en gouvernance, transformation et architecture des systèmes d'information.</li>
+          <li>Ingénierie des exigences, modélisation de l'entreprise et direction de projets.</li>
+          <li>Systèmes décisionnels, intelligence artificielle, sécurité et management des connaissances.</li>
           <li>Mémoire de recherche sur les communs numériques dans l'administration.</li>
         </ul>
+        <div class="detail">
+          <p class="contexte">Formation continue conçue pour articuler les dimensions stratégiques, organisationnelles et techniques du management des systèmes d'information et de connaissance.</p>
+          <section class="bloc"><h4>Gouvernance et transformation</h4><ul>
+            <li>Stratégie d'organisation, alignement du système d'information et conduite du changement.</li>
+            <li>Ingénierie des exigences et modélisation de l'entreprise pour relier besoins métiers, processus et trajectoire SI.</li>
+            <li>Gouvernance des SI, direction de projets et pilotage des portefeuilles.</li>
+          </ul></section>
+          <section class="bloc"><h4>Architecture, données et connaissances</h4><ul>
+            <li>Architecture d'entreprise et urbanisation des systèmes d'information et de communication.</li>
+            <li>Qualité, sécurité et maîtrise des risques SI.</li>
+            <li>Systèmes d'information décisionnels, intelligence artificielle, management des connaissances et Big Data.</li>
+          </ul></section>
+          <section class="bloc"><h4>Recherche</h4><ul>
+            <li>Méthodes de recherche et mémoire consacré aux facteurs d'institutionnalisation des communs numériques au sein de l'administration.</li>
+          </ul></section>
+        </div>
       </article>
 
       <article class="fiche" id="f-memoire">
@@ -781,68 +919,104 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
       </article>
 
       <article class="fiche" id="f-dtse">
-        <h3>Master 2 DTSE</h3>
+        <h3>Master 2 DSTE</h3>
         <p class="meta">Université Toulouse 1 Capitole · 2013 – 2014</p>
-        <ul class="resume"><li>Droit et sciences du travail européen.</li></ul>
+        <ul class="resume">
+          <li>Droit et sciences du travail européen.</li>
+          <li>Formation pluridisciplinaire associant droit social, économie du travail, ressources humaines et analyse des organisations.</li>
+          <li>Approche européenne et comparée des relations professionnelles, de l'emploi et de la protection sociale.</li>
+        </ul>
+        <div class="detail">
+          <p class="contexte">Formation à l'interface du droit, de l'économie et des sciences de gestion, centrée sur les transformations du travail dans une perspective européenne et comparée.</p>
+          <section class="bloc"><h4>Droit social et relations professionnelles</h4><ul>
+            <li>Droit du travail approfondi et analyse des normes sociales nationales, européennes et internationales.</li>
+            <li>Comparaison des systèmes européens de relations professionnelles, d'emploi, de formation et de protection sociale.</li>
+            <li>Négociation collective, dialogue social et accompagnement juridique des transformations.</li>
+          </ul></section>
+          <section class="bloc"><h4>Économie du travail et organisations</h4><ul>
+            <li>Économie du travail et analyse des politiques d'emploi.</li>
+            <li>Gestion des ressources humaines et analyse des organisations.</li>
+            <li>Lecture croisée des dynamiques juridiques, sociales et organisationnelles du travail.</li>
+          </ul></section>
+          <section class="bloc"><h4>Apport au parcours</h4><ul>
+            <li>Un socle pour conduire le changement en tenant ensemble organisation, dialogue social et situations de travail.</li>
+          </ul></section>
+        </div>
       </article>
     </section>
 
     <section class="page-noeud" id="publications" data-icone="book" aria-labelledby="t-publications">
       <h2 id="t-publications">Publications</h2>
-      <p class="chapeau">Deux espaces d'écriture, l'un sur les communs numériques, l'autre sur la transformation des organisations. Une galerie enfin, tenue à titre personnel, où l'IA sert cette fois la création d'images.</p>
+      <p class="chapeau">Je publie des chroniques, des vidéos et une revue de recherche. Sous le nom ElegArtex, j’explore la création de séries photographiques avec l’IA.</p>
 
       <article class="fiche" id="pub-communs">
-        <h3>communs-numeriques.fr</h3>
-        <p class="meta">Blog</p>
-        <ul class="resume">
-          <li>Communs numériques, souveraineté, administration.</li>
-          <li>Diffusion du mémoire de recherche.</li>
-        </ul>
-        <ul class="actions"><li><a href="https://communs-numeriques.fr" rel="noopener">Ouvrir communs-numeriques.fr</a></li></ul>
+        <h3>Les Communs Numériques</h3>
+        <p class="meta">Revue de recherche et de vulgarisation</p>
+        <ul class="resume"><li>Une revue en ligne issue de mon mémoire de master à la Sorbonne.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Plusieurs niveaux de lecture</h4><p class="contexte">Sept questions introduisent les notions. Le lecteur peut ensuite consulter les analyses, le glossaire ou remonter à l’intégralité du mémoire sur les communs numériques dans l’administration.</p></section>
+        </div>
+        <ul class="actions"><li><a href="https://communs-numeriques.fr/">Lire la revue</a></li><li><a href="#f-memoire">Mémoire de recherche</a></li><li><a href="portfolio/#sites">Conception du site →</a></li></ul>
       </article>
 
       <article class="fiche" id="pub-elegartech">
-        <h3>Newsletter ElegArtech</h3>
-        <p class="meta">elegartech.substack.com</p>
-        <ul class="resume"><li>Transformation numérique, IA en organisation, souveraineté.</li></ul>
-        <ul class="actions"><li><a href="https://elegartech.substack.com" rel="noopener">Ouvrir la newsletter</a></li></ul>
+        <h3>ElegArtech</h3>
+        <p class="meta">Chroniques, vidéos et Observatoire</p>
+        <ul class="resume"><li>Je publie sur le numérique public, l’IA dans les organisations et la souveraineté.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>De la chronique à l’outil</h4><p class="contexte">Je confronte les décisions publiques à leurs conditions de mise en œuvre. Les chroniques alimentent aussi des vidéos et des questionnaires qui permettent au lecteur d’examiner son propre programme.</p></section>
+        </div>
+        <ul class="actions"><li><a href="https://elegartech.fr/">Lire ElegArtech</a></li><li><a href="https://elegartech.fr/observatoire">L’Observatoire</a></li><li><a href="#dev-editorial">La plateforme</a></li></ul>
       </article>
 
       <article class="fiche" id="pub-elegartex">
         <h3>Galerie ElegArtex</h3>
-        <p class="meta">elegartex.fr</p>
-        <ul class="resume">
-          <li>Photographie numérique générée par IA, six séries depuis 2024.</li>
-          <li>Pratique personnelle, hors du cadre professionnel.</li>
-        </ul>
-        <ul class="actions"><li><a href="https://elegartex.fr" rel="noopener">Ouvrir la galerie</a></li></ul>
+        <p class="meta">Création personnelle · depuis 2024</p>
+        <ul class="resume"><li>Six séries de portraits et de scènes réalisées avec l’IA générative.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>La Rayure</h4><p class="contexte">J’ai repris un motif sur cinq portraits. Du tissu à la peau, la rayure change de direction et de place, tandis que la palette relie les images entre elles.</p></section>
+        </div>
+        <ul class="actions"><li><a href="https://elegartex.fr/">Voir la galerie</a></li><li><a href="portfolio/#creation">Trois portraits commentés →</a></li></ul>
+      </article>
+
+      <article class="fiche" id="pub-video">
+        <h3>La chaîne ElegArtech</h3>
+        <p class="meta">Chroniques en vidéo</p>
+        <ul class="resume"><li>J’adapte mes articles au format vidéo, du choix de l’angle au montage.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Changer de format</h4><p class="contexte">Pour traiter la réversibilité d’un marché informatique, j’ai retenu une question courte pour la miniature et un exemple à expliquer face caméra. Les documents et les chiffres servent de repères visuels.</p></section>
+        </div>
+        <ul class="actions"><li><a href="https://elegartech.fr/videos">Voir les vidéos</a></li><li><a href="portfolio/#video">Du texte à la vidéo →</a></li></ul>
       </article>
     </section>
 
     <section class="page-noeud" id="developpements" data-icone="chevrons" aria-labelledby="t-developpements">
       <h2 id="t-developpements">Développements</h2>
-      <p class="chapeau">Deux applications conçues et développées hors cadre institutionnel. Elles prolongent des problèmes rencontrés en poste, le pilotage des ressources d'un côté, la fiabilité du patrimoine documentaire de l'autre.</p>
+      <p class="chapeau">Mes projets personnels prolongent des questions rencontrées en poste. Comment répartir le travail, entretenir une documentation ou déléguer une tâche à un agent ?</p>
 
       <article class="fiche" id="dev-rationarium">
         <h3>Rationarium</h3>
-        <p class="meta">En développement actif · TypeScript, React, TanStack, PostgreSQL</p>
+        <p class="meta">Logiciel libre · TypeScript, React, TanStack, PostgreSQL</p>
         <ul class="resume">
-          <li>Pilotage des projets et des ressources en collectivité territoriale.</li>
+          <li>Planification des projets, des tâches et des disponibilités d’une équipe.</li>
           <li>Une seule grille temporelle réconcilie tout ce qui occupe une personne, sur une organisation en directions, départements et services.</li>
-          <li>Architecte et développeur principal.</li>
+          <li>Conception de l’application et coordination des agents de développement.</li>
         </ul>
         <div class="detail">
-          <p class="contexte">Pilotage des projets et des ressources en collectivité territoriale.</p>
+          <section class="bloc"><h4>Mon rôle</h4><p class="contexte">J’ai défini les usages attendus et coordonné les agents qui ont réalisé l’application.</p></section>
+
+          <p class="contexte">Planification des projets, des tâches et des disponibilités d’une équipe.</p>
           <section class="bloc"><h4>Le problème</h4><ul>
             <li>Le suivi de projet échoue rarement par manque d'outils, il échoue parce qu'il y en a trop.</li>
             <li>Une seule grille temporelle réconcilie donc tout ce qui occupe une personne, congé, télétravail, tâche de projet, permanence et réunion, sur une organisation en directions, départements et services.</li>
           </ul></section>
           <section class="bloc"><h4>Cadre et contraintes</h4><ul>
-            <li>Outil interne, réseau fermé, bilingue et conforme RGAA.</li>
+            <li>Application libre et auto-hébergée, en français et en anglais, utilisable sur un réseau fermé.</li>
             <li>Stack : TypeScript, React, TanStack, PostgreSQL, Prisma, Turborepo.</li>
             <li><a href="rationarium/">Voir l'aperçu du produit et les écrans →</a></li>
           </ul></section>
         </div>
+        <ul class="actions"><li><a href="portfolio/#applications">Développement assisté par IA →</a></li></ul>
       </article>
 
       <article class="fiche" id="dev-codicillus">
@@ -854,6 +1028,8 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li>Le corpus se lit aussi comme un graphe de dépendances.</li>
         </ul>
         <div class="detail">
+          <section class="bloc"><h4>Mon rôle</h4><p class="contexte">J’ai défini les usages attendus et coordonné les agents qui ont réalisé l’application.</p></section>
+
           <p class="contexte">Base de connaissances documentaire interne, auto-hébergée.</p>
           <section class="bloc"><h4>Le problème</h4><ul>
             <li>Un patrimoine éparpillé, procédures, cartographies en tableur, PDF et liens, remplacé par un point d'entrée unique et cherchable.</li>
@@ -866,12 +1042,54 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
             <li><a href="codicillus/">Découvrir Codicillus et sa vivacité documentaire →</a></li>
           </ul></section>
         </div>
+        <ul class="actions"><li><a href="portfolio/#applications">Développement assisté par IA →</a></li></ul>
+      </article>
+
+      <article class="fiche" id="dev-petitio">
+        <h3>Petitio</h3>
+        <p class="meta">Projet personnel · SvelteKit et SQLite</p>
+        <ul class="resume"><li>Suivre une candidature depuis son premier examen jusqu’aux échanges et aux relances.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Continuité du dossier</h4><p class="contexte">J’ai réuni les offres, les documents, les courriels et les entretiens autour d’une même candidature. Les indicateurs et les rappels permettent de reprendre le dossier à la prochaine échéance.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#agents">Organisation du suivi →</a></li></ul>
+      </article>
+
+      <article class="fiche" id="dev-assistant">
+        <h3>Assistant personnel</h3>
+        <p class="meta">Automatisation et agents IA</p>
+        <ul class="resume"><li>Déléguer la rédaction de brouillons tout en conservant la décision d’envoi.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Une limite explicite</h4><p class="contexte">Mon assistant rassemble les éléments utiles et dépose une proposition dans la messagerie. Son outil de rédaction ne propose aucune commande d’envoi. Je vérifie les faits et les engagements avant de répondre.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#agents">Voir l’étude de cas →</a></li></ul>
+      </article>
+
+      <article class="fiche" id="dev-editorial">
+        <h3>Plateforme ElegArtech</h3>
+        <p class="meta">Conception web et édition</p>
+        <ul class="resume"><li>Une plateforme pour écrire, publier et relier chroniques, vidéos et questionnaires.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Parcours de lecture</h4><p class="contexte">J’ai organisé les entrées dans le site autour des usages du lecteur. Un tissage de rubans lui permet de passer de la lecture à la vidéo ou à l’examen de son projet.</p></section>
+          <section class="bloc"><h4>Côté édition</h4><p class="contexte">L’administration réunit la préparation des articles, les médias, les envois de la newsletter et le suivi de l’audience.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#sites">Les trois sites →</a></li><li><a href="#pub-elegartech">Les chroniques</a></li></ul>
+      </article>
+
+      <article class="fiche" id="dev-video">
+        <h3>Atelier audiovisuel</h3>
+        <p class="meta">Montage et automatisation · HyperFrames</p>
+        <ul class="resume"><li>Je prépare les découpages, les éléments graphiques et le montage à partir de mes prises de vue.</li></ul>
+        <div class="detail">
+          <section class="bloc"><h4>Du texte au montage</h4><p class="contexte">J’utilise des agents pour préparer les séquences et assembler les éléments d’habillage. Je contrôle le montage, la lisibilité des sources et le son avant publication.</p></section>
+        </div>
+        <ul class="actions"><li><a href="portfolio/#video">Voir l’étude de cas →</a></li><li><a href="#pub-video">La chaîne</a></li></ul>
       </article>
     </section>
 
     <section class="page-noeud" id="contact" data-icone="mail" aria-labelledby="t-contact">
       <h2 id="t-contact">Contact</h2>
-      <p class="chapeau">Ouvert à un poste de direction ou à une mission de management de transition.</p>
+      <p class="chapeau">Disponible pour un poste de direction ou une mission de management de transition. Je suis aussi ouvert aux échanges sur vos besoins en conseil et en formation à l’IA.</p>
       <article class="fiche" id="contact-actions">
         <h3>Alexandre Berge</h3>
         <p class="meta">Paris 13<sup>e</sup> · mobilité nationale</p>
@@ -879,6 +1097,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
           <li><a href="mailto:contact@alexandre-berge.fr">contact@alexandre-berge.fr</a></li>
           <li><a href="https://www.linkedin.com/in/bergealexandre" rel="me noopener">linkedin.com/in/bergealexandre</a></li>
           <li><a href="assets/cv-alexandre-berge.pdf" download="CV_Alexandre-Berge.pdf">Télécharger le CV en PDF</a></li>
+          <li><a href="portfolio/">Parcourir mes réalisations</a></li>
         </ul>
       </article>
     </section>
@@ -901,13 +1120,13 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
   "url":"https://alexandre-berge.fr/",
   "image":"https://alexandre-berge.fr/assets/portrait-alexandre-berge.webp",
   "email":"mailto:contact@alexandre-berge.fr",
-  "jobTitle":"Responsable du département informatique",
+  "hasOccupation":{"@type":"Occupation","name":"Direction de programme et transformation des systèmes d’information"},
   "description":"Directeur de programme, transformation SI et IA, management de transition. Dix-huit ans de management dans la protection sociale.",
   "address":{"@type":"PostalAddress","addressLocality":"Paris","addressCountry":"FR"},
   "sameAs":[
     "https://www.linkedin.com/in/bergealexandre",
     "https://communs-numeriques.fr",
-    "https://elegartech.substack.com",
+    "https://elegartech.fr/",
     "https://elegartex.fr",
     "https://github.com/ElegArtech"
   ],
@@ -916,7 +1135,7 @@ html.avant .sq{opacity:0;transform:translateY(9px)}
     {"@type":"CollegeOrUniversity","name":"Université Paris 1 Panthéon-Sorbonne"},
     {"@type":"CollegeOrUniversity","name":"Université Toulouse 1 Capitole"}
   ],
-  "worksFor":{"@type":"Organization","name":"CPAM des Hauts-de-Seine"}
+  "subjectOf":{"@type":"CollectionPage","url":"https://alexandre-berge.fr/portfolio/","name":"Réalisations d’Alexandre Berge"}
 }
 </script>
 
@@ -955,41 +1174,50 @@ const NOEUDS = [
   {id:'p-rsi', type:'sous', parent:'parcours', x:175, y:410, etiq:['RSI Poitou-Charentes','Manager logistique'], long:'Manager du pôle logistique, RSI Poitou-Charentes', etape:1},
 
   {id:'realisations', type:'majeur', x:395, y:640, icone:'tools', etiq:['Réalisations'], long:'Réalisations et outils conçus', retour:'aux réalisations', etape:2},
+  {id:'r-cr-ca', type:'sous', parent:'realisations', x:190, y:650, etiq:['Comptes rendus', 'de CA'], long:'Rédaction assistée des comptes rendus du conseil', etape:2},
+  {id:'r-gouvernance-ia', type:'sous', parent:'realisations', x:518, y:675, etiq:['Gouvernance IA'], long:'Organiser les décisions et les relais métier', etape:2},
+  {id:'r-ateliers', type:'sous', parent:'realisations', x:492, y:571, etiq:['Ateliers IA'], long:'Former à partir des situations de travail', etape:2},
   {id:'r-fusion', type:'sous', parent:'realisations', x:522, y:762, etiq:['Fusion régionale','DRSM vers CPAM'], long:'Fusion régionale DRSM vers CPAM, programme national TAM', etape:2},
   {id:'r-depotdoc', type:'sous', parent:'realisations', x:303, y:513, etiq:['depotdoc.fr'], long:'Plateforme de dépôt de documents et de formulaires, 30 000 utilisations par mois', etape:2},
-  {id:'r-campagnes', type:'sous', parent:'realisations', x:214, y:588, etiq:['Campagnes de déploiement'], long:'Outil de gestion des campagnes de déploiement IT', etape:2},
+  {id:'r-campagnes', type:'sous', parent:'realisations', x:214, y:588, etiq:['Campagnes de','déploiement'], long:'Outil de gestion des campagnes de déploiement IT', etape:2},
   {id:'r-helpdesk', type:'sous', parent:'realisations', x:228, y:707, etiq:['Pilotage helpdesk'], long:'Outil de pilotage du helpdesk pour les managers de proximité', etape:2},
-  {id:'r-ia-interne', type:'sous', parent:'realisations', x:302, y:802, etiq:['IA interne'], long:'IA interne en RAG sur base de données graphe, et premiers cas d\'usage', etape:2},
-  {id:'r-instruments', type:'sous', parent:'realisations', x:418, y:803, etiq:['Instruments de pilotage'], long:"Outils d'évaluation et tableaux de bord de l'activité métier", etape:2},
+  {id:'r-ia-interne', type:'sous', parent:'realisations', x:302, y:802, etiq:['IA locale','et RAG'], long:'Assistance documentaire et expérimentation de modèles locaux', etape:2},
+  {id:'r-instruments', type:'sous', parent:'realisations', x:418, y:803, etiq:['Instruments','de pilotage'], long:"Outils d'évaluation et tableaux de bord de l'activité métier", etape:2},
 
-  /* Grappe recomposée : sept sous-nœuds, étiquettes sur deux lignes.
+  /* Grappe recomposée : dix sous-nœuds, étiquettes sur deux lignes.
      L'étiquette du majeur est forcée à gauche, sinon elle se pose sur ses propres rameaux. */
   {id:'competences', type:'majeur', x:760, y:680, icone:'stack', etiq:['Compétences'], long:'Compétences', retour:'aux compétences', etape:3, etiquette:{ancrage:'end', dx:-37, dy:4}},
-  {id:'c-gouvernance', type:'sous', parent:'competences', x:639, y:739, etiq:['Direction et','gouvernance'], long:'Direction, gouvernance et conduite du changement', etape:3},
-  {id:'c-pilotage', type:'sous', parent:'competences', x:680, y:789, etiq:['Pilotage','et mesure'], long:'Instruments de pilotage, KPI, tableaux de bord, appui au pilotage', etape:3},
-  {id:'c-ia', type:'sous', parent:'competences', x:857, y:774, etiq:['Intelligence','artificielle'], long:'Intelligence artificielle', etape:3},
+  {id:'c-transmission', type:'sous', parent:'competences', x:672, y:560, etiq:['Formation et', 'transmission'], long:'Conception et animation des ateliers', etape:3},
+  {id:'c-gouvernance', type:'sous', parent:'competences', x:634, y:739, etiq:['Direction et','gouvernance'], long:'Direction, gouvernance et conduite du changement', etape:3},
+  {id:'c-pilotage', type:'sous', parent:'competences', x:657, y:798, etiq:['Pilotage','et mesure'], long:'Instruments de pilotage, KPI, tableaux de bord, appui au pilotage', etape:3},
+  {id:'c-ia', type:'sous', parent:'competences', x:905, y:779, etiq:['Intelligence','artificielle'], long:'Intelligence artificielle', etape:3},
   {id:'c-technique', type:'sous', parent:'competences', x:893, y:654, etiq:['Architecture et','développement'], long:'Architecture et infrastructure ; développement applicatif', etape:3},
   {id:'c-data', type:'sous', parent:'competences', x:866, y:596, etiq:['Data et','décisionnel'], long:'Data et décisionnel', etape:3},
-  {id:'c-km', type:'sous', parent:'competences', x:739, y:813, etiq:['Knowledge','management'], long:'Knowledge management et capitalisation', etape:3},
+  {id:'c-km', type:'sous', parent:'competences', x:737, y:829, etiq:['Knowledge','management'], long:'Knowledge management et capitalisation', etape:3},
   {id:'c-securite', type:'sous', parent:'competences', x:815, y:557, etiq:['Sécurité et','conformité'], long:'Sécurité des systèmes d\'information, PSSI, RGPD', etape:3},
-  {id:'c-support', type:'sous', parent:'competences', x:803, y:808, etiq:['Support et','exploitation'], long:'Support et services, ITIL, helpdesk multiniveaux', etape:3},
+  {id:'c-support', type:'sous', parent:'competences', x:814, y:824, etiq:['Support et','exploitation'], long:'Support et services, ITIL, helpdesk multiniveaux', etape:3},
   {id:'c-opensource', type:'sous', parent:'competences', x:889, y:718, etiq:['Open source et','souveraineté'], long:'Open source et souveraineté', etape:3},
 
   {id:'formation', type:'majeur', x:960, y:500, icone:'school', etiq:['Formation'], long:'Formation universitaire', retour:'à la formation', etape:4},
   {id:'f-msic', type:'sous', parent:'formation', x:1075, y:450, etiq:['Master MSIC','Panthéon-Sorbonne'], long:"Master 2 Executive management des systèmes d'information et des connaissances", etape:4},
-  {id:'f-memoire', type:'sous', parent:'formation', x:1000, y:370, etiq:['Mémoire','communs numériques'], long:"Mémoire du master MSIC : les facteurs d'institutionnalisation des communs numériques au sein de l'administration", etape:4},
-  {id:'f-dtse', type:'sous', parent:'formation', x:1060, y:580, etiq:['Master DTSE','Toulouse Capitole'], long:'Master 2 droit et sciences du travail européen', etape:4},
+  {id:'f-memoire', type:'sous', parent:'formation', x:1060, y:396, etiq:['Mémoire','communs numériques'], long:"Mémoire du master MSIC : les facteurs d'institutionnalisation des communs numériques au sein de l'administration", etape:4},
+  {id:'f-dtse', type:'sous', parent:'formation', x:1060, y:580, etiq:['Master DSTE','Toulouse Capitole'], long:'Master 2 droit et sciences du travail européen', etape:4},
 
   {id:'publications', type:'majeur', x:970, y:245, icone:'book', etiq:['Publications'], long:'Publications et écrits', retour:'aux publications', etape:5},
-  {id:'pub-communs', type:'sous', parent:'publications', x:1090, y:205, etiq:['communs-numeriques.fr'], long:'Blog consacré aux communs numériques et à la souveraineté', etape:5},
-  {id:'pub-elegartech', type:'sous', parent:'publications', x:1085, y:320, etiq:['Newsletter ElegArtech'], long:"Newsletter sur la transformation numérique et l'IA en organisation", etape:5},
-  {id:'pub-elegartex', type:'sous', parent:'publications', x:1090, y:262, etiq:['Galerie ElegArtex'], long:'Galerie de photographie numérique générée par IA, tenue à titre personnel', etape:5},
+  {id:'pub-video', type:'sous', parent:'publications', x:930, y:320, etiq:['Vidéos'], long:'La chaîne ElegArtech', etape:5},
+  {id:'pub-communs', type:'sous', parent:'publications', x:1115, y:209, etiq:['Les Communs','Numériques'], long:'Revue de recherche et de vulgarisation sur les communs numériques', etape:5},
+  {id:'pub-elegartech', type:'sous', parent:'publications', x:1125, y:323, etiq:['ElegArtech'], long:'Chroniques, vidéos et Observatoire du numérique public', etape:5},
+  {id:'pub-elegartex', type:'sous', parent:'publications', x:1130, y:265, etiq:['Galerie ElegArtex'], long:'Galerie de photographie numérique générée par IA, tenue à titre personnel', etape:5},
 
   /* Position réservée dans la composition, masquée tant que le nœud ne porte aucun sous-nœud. */
   {id:'certifications', type:'majeur', x:215, y:470, icone:'certificate', etiq:['Certifications'], long:'Certifications', retour:'aux certifications', etape:6, masque:true},
 
-  {id:'developpements', type:'majeur', x:850, y:105, icone:'chevrons', etiq:['Développements'], long:'Applications conçues hors cadre institutionnel', retour:'aux développements', etape:6},
-  {id:'dev-rationarium', type:'sous', parent:'developpements', x:955, y:50, etiq:['Rationarium'], long:'Pilotage des projets et des ressources en collectivité territoriale', etape:6},
+  {id:'developpements', type:'majeur', x:850, y:113, icone:'chevrons', etiq:['Développements'], long:'Applications conçues hors cadre institutionnel', retour:'aux développements', etape:6},
+  {id:'dev-video', type:'sous', parent:'developpements', x:1015, y:105, etiq:['Atelier vidéo'], long:'Montage avec HyperFrames', etape:6},
+  {id:'dev-editorial', type:'sous', parent:'developpements', x:850, y:204, etiq:['Plateforme', 'ElegArtech'], long:'Production et diffusion de contenus', etape:6},
+  {id:'dev-assistant', type:'sous', parent:'developpements', x:725, y:165, etiq:['Assistant', 'personnel'], long:'Automatisation des brouillons de courrier', etape:6},
+  {id:'dev-petitio', type:'sous', parent:'developpements', x:765, y:40, etiq:['Petitio'], long:'Suivi des candidatures', etape:6},
+  {id:'dev-rationarium', type:'sous', parent:'developpements', x:955, y:50, etiq:['Rationarium'], long:'Planification des projets et des disponibilités', etape:6},
   {id:'dev-codicillus', type:'sous', parent:'developpements', x:980, y:170, etiq:['Codicillus'], long:'Base de connaissances documentaire interne, auto-hébergée', etape:6},
 
   {id:'contact', type:'majeur', x:622, y:120, icone:'mail', etiq:['Contact'], long:'Contact', retour:'au contact', etape:6}
@@ -997,6 +1225,22 @@ const NOEUDS = [
 
 /* n : 1 = lien de création, 2 = lien d'exercice, de réemploi ou de formation */
 const TRANSVERSALES = [
+  {a:'r-cr-ca', b:'p-charente-si', n:1, t:'creation', mot:'réalisés à'},
+  {a:'r-gouvernance-ia', b:'p-cpam92', n:1, t:'creation', mot:'définie à'},
+  {a:'r-ateliers', b:'p-charente-si', n:1, t:'creation', mot:'initiés à'},
+  {a:'r-ateliers', b:'p-drsm', n:2, t:'exercice', mot:'animés à'},
+  {a:'r-ateliers', b:'p-cpam92', n:2, t:'exercice', mot:'animés à'},
+  {a:'c-transmission', b:'p-carsat', n:2, t:'exercice'},
+  {a:'c-transmission', b:'r-ateliers', n:2, t:'exercice', mot:'mise en pratique dans'},
+  {a:'c-ia', b:'r-ia-interne', n:2, t:'exercice', mot:'expérimentée avec'},
+  {a:'c-ia', b:'r-cr-ca', n:2, t:'exercice', mot:'appliquée aux'},
+  {a:'c-ia', b:'r-gouvernance-ia', n:2, t:'exercice', mot:'encadrée par'},
+  {a:'c-ia', b:'dev-assistant', n:2, t:'exercice', mot:'mise en pratique avec'},
+  {a:'c-ia', b:'pub-elegartex', n:2, t:'exercice', mot:'création visuelle sur'},
+  {a:'dev-editorial', b:'pub-elegartech', n:1, t:'filiation', mot:'héberge'},
+  {a:'dev-petitio', b:'c-pilotage', n:1, t:'creation'},
+  {a:'dev-video', b:'pub-video', n:1, t:'filiation', mot:'alimente'},
+  {a:'pub-elegartech', b:'pub-video', n:2, t:'filiation', mot:'décliné en'},
   {a:'r-fusion', b:'p-drsm', n:1, t:'creation'},
   {a:'r-campagnes', b:'r-fusion', n:2, t:'exercice', mot:'éprouvé lors de'},
   {a:'c-gouvernance', b:'r-fusion', n:2, t:'exercice', mot:'exercée sur'},
@@ -1180,6 +1424,7 @@ VISIBLES.forEach(n => {
     g.setAttribute('aria-describedby', infobulle.id);
   }
   n.dom = g; n.domTexte = txt; n.pos = pos;
+  if (n.type === 'sous') g.classList.add('secondaire');
   gNoeuds.appendChild(g);
 });
 
@@ -1239,17 +1484,47 @@ function poserVue(cx, cy, largeur, sansBornes) {
   if (!sansBornes) borner();
   appliquerVue();
 }
+// Composition compacte des branches. Les coordonnées du graphe complet
+// restent disponibles pour le retour au bureau après une rotation.
+const grandPlan = new Map(VISIBLES.map(n => [n.id, [n.bx,n.by]]));
+function placerBranches() {
+  const etroit = petit();
+  const a = ratio();
+  const largeur = a < .86 ? Math.min(990, 420/a) : 480;
+  const hauteur = Math.min(700, largeur*a);
+  const x = largeur * .303, y = hauteur * .35;
+  const centres = {
+    profil:[0,0], parcours:[-x,-y*.64], contact:[0,-y*1.07],
+    developpements:[x,-y*.64], realisations:[-x,y*.24],
+    publications:[x,y*.24], competences:[-x*.66,y], formation:[x*.66,y]
+  };
+  VISIBLES.forEach(n => {
+    const [ox,oy]=grandPlan.get(n.id);
+    const p = etroit && centres[n.id];
+    n.x=n.bx=p ? HUB.bx+p[0] : ox;
+    n.y=n.by=p ? HUB.by+p[1] : oy;
+    if (p) poserEtiquette(n,'middle',0,n.r+24);
+    else n.domTexte.setAttribute('y',n.pos.y-n.by);
+    if (!p) {
+      n.domTexte.setAttribute('text-anchor',n.pos.ancrage);
+      for (const ts of n.domTexte.children) ts.setAttribute('x',n.pos.x-n.bx);
+    }
+  });
+  dessiner();
+  return {cx:HUB.bx,cy:HUB.by+7,l:largeur};
+}
 function cadrageBase() {
   const a = ratio();
   const l = Math.max(BBOX.x1 - BBOX.x0, (BBOX.y1 - BBOX.y0) / a);
-  if (petit()) return {cx:HUB.x, cy:HUB.y - 10, l:Math.min(l, 620)};
+
   return {cx:(BBOX.x0 + BBOX.x1) / 2, cy:(BBOX.y0 + BBOX.y1) / 2, l:l};
 }
 let tweenVue = null, vueLibre = false;
 function recadrer(anime) {
   vueLibre = false;
   svg.classList.toggle('petit', petit());
-  const c = cadrageBase();
+  const compact = placerBranches();
+  const c = petit() ? compact : cadrageBase();
   if (tweenVue) { cancelAnimationFrame(tweenVue); tweenVue = null; }
   if (!anime || doux()) { poserVue(c.cx, c.cy, c.l, true); return; }
   const d0 = {x:vue.x + vue.w / 2, y:vue.y + vue.h / 2, l:vue.w}, t0 = performance.now();
@@ -1293,7 +1568,7 @@ function jouer() {
   tout.forEach(d => d.classList.add('cache'));
   VISIBLES.forEach(n => { if (n.type !== 'hub') n.dom.setAttribute('tabindex', '-1'); });
   document.documentElement.classList.remove('avant');
-  if (doux()) { toutMontrer(); return; }
+  if (doux() || petit()) { toutMontrer(); return; }
   introEnCours = true;
   const paraitre = (dom, t) => minuteurs.push(setTimeout(() => dom.classList.remove('cache'), t));
   SEQ.forEach(e => paraitre(e, (+e.dataset.seq) * 200));
@@ -1310,7 +1585,8 @@ function jouer() {
   const finTrame = RETARDS[7] + TRANSVERSALES.length * 42 + 200;
   minuteurs.push(setTimeout(() => svg.classList.add('moment'), RETARDS[7] + 300));
   minuteurs.push(setTimeout(() => { svg.classList.add('fondu'); svg.classList.remove('moment'); }, finTrame + 900));
-  minuteurs.push(setTimeout(() => { svg.classList.remove('fondu'); introEnCours = false; }, finTrame + 2700));
+  minuteurs.push(setTimeout(() => { svg.classList.remove('fondu'); introEnCours = false;
+    VISIBLES.forEach(n => { if (n.type !== 'hub') n.dom.setAttribute('tabindex','0'); }); }, finTrame + 2700));
 }
 
 /* ============================================================
@@ -1533,7 +1809,11 @@ function equiper(racine) {
 
 function construireSection(id) {
   const c = document.getElementById(id).cloneNode(true);
-  c.querySelectorAll('.fiche[id]').forEach(f => { f.dataset.cle = f.id; });
+  c.querySelectorAll('.fiche[id]').forEach(f => {
+    f.dataset.cle = f.id;
+    f.classList.remove('deploye','vise');
+    f.querySelector('.deplier')?.remove();
+  });
   c.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
   c.removeAttribute('id');
   c.removeAttribute('aria-labelledby');
@@ -1552,13 +1832,13 @@ function dispositionColonne(niveau) {
   const b = vue;
   const enfants = VISIBLES.filter(n => n.parent === ouvert);
   const colonne = b.x + (niveau === 3 ? b.w * .045 : b.w * .095);
-  const pasY = b.h * (enfants.length > 5 ? .125 : .145);
+  const pasY = b.h * Math.min(.145, .68 / Math.max(1, enfants.length - 1));
   const cibles = {};
   cibles[ouvert] = {x:colonne, y:b.y + b.h * (niveau === 3 ? .07 : .11)};
   const debutY = niveau === 3
     ? b.y + b.h * .19
-    : Math.max(b.y + b.h * .33, b.y + b.h * .5 - (enfants.length - 1) * pasY / 2);
-  const pas3 = b.h * .088;
+    : Math.max(b.y + b.h * .255, b.y + b.h * .57 - (enfants.length - 1) * pasY / 2);
+  const pas3 = b.h * Math.min(.115, .75 / Math.max(1, enfants.length - 1));
   enfants.forEach((n, i) => cibles[n.id] = {x:colonne, y:debutY + i * (niveau === 3 ? pas3 : pasY)});
   VISIBLES.forEach(n => { if (!cibles[n.id]) cibles[n.id] = {x:n.x, y:n.y}; });
   return {cibles:cibles, bord:b.x + b.w * (niveau === 3 ? .11 : .29)};
@@ -1625,7 +1905,13 @@ function marquerNoeuds() {
   VISIBLES.forEach(n => n.dom.classList.toggle('actif', n.id === detailOuvert));
 }
 
+// La fiche occupe l’écran sous le bandeau sur les petits écrans.
+function isolerFiche(active) {
+  document.querySelector('.identite').inert = active;
+  svg.toggleAttribute('inert',active);
+}
 function ouvrirNoeud(id) {
+  isolerFiche(petit());
   toutMontrer();
   ouvert = id;
   detailOuvert = null;
@@ -1668,6 +1954,24 @@ function ouvrirDetail(cle) {
   panneau.classList.add('niveau3');
   corps.querySelectorAll('.fiche').forEach(f => f.classList.toggle('actif', f.dataset.cle === cle));
   corps.scrollTop = 0;
+  corps.querySelector('.suivantes')?.remove();
+  const voisins = Array.from(corps.querySelectorAll('.fiche[data-cle]'), f => PAR_ID[f.dataset.cle])
+    .filter(n => n && aDetail(n.id));
+  if (voisins.length > 1) {
+    const nav = document.createElement('nav');
+    nav.className = 'suivantes';
+    nav.setAttribute('aria-label','Autres fiches de la rubrique');
+    for (const sens of voisins.length === 2 ? [1] : [-1,1]) {
+      const index = voisins.indexOf(PAR_ID[cle]);
+      const cible = voisins[(index+sens+voisins.length)%voisins.length];
+      const lien = document.createElement('a');
+      lien.href = '#'+cible.id;
+      lien.textContent = (sens < 0 ? '← ' : '') + cible.etiq.join(' ') + (sens > 0 ? ' →' : '');
+      nav.appendChild(lien);
+    }
+    corps.appendChild(nav);
+  }
+  if (document.body.classList.contains('clavier')) retour.focus();
   retour.textContent = '← Retour ' + (PAR_ID[ouvert].retour || 'à ' + PAR_ID[ouvert].etiq[0]);
   marquerNoeuds();
   if (petit()) return;
@@ -1675,7 +1979,12 @@ function ouvrirDetail(cle) {
      encore en cours d'animation. La colonne d'identité va se refermer en 0,8 s :
      si on le laisse courir, ses dernières images mesurent une scène à demi
      élargie et figent un viewBox trop haut. On le pose avant de refermer. */
-  if (tweenVue) recadrer(false);
+  if (tweenVue) {
+    cancelAnimationFrame(tweenVue);
+    tweenVue = null;
+    const c = cadrageBase();
+    poserVue(c.cx, c.cy, c.l, true);
+  }
   document.body.classList.add('niveau3');
   const majeur = PAR_ID[ouvert], enfants = VISIBLES.filter(n => n.parent === ouvert);
   majeur.dom.classList.add('muet');
@@ -1688,7 +1997,10 @@ function ouvrirDetail(cle) {
 
 function fermerDetail() {
   if (!detailOuvert) return;
+  const precedente = detailOuvert;
+  corps.querySelector('.suivantes')?.remove();
   detailOuvert = null;
+  requestAnimationFrame(() => { if (!detailOuvert && ouvert) viser(precedente); });
   panneau.classList.remove('niveau3');
   document.body.classList.remove('niveau3');
   corps.querySelectorAll('.fiche').forEach(f => f.classList.remove('actif'));
@@ -1706,7 +2018,8 @@ function fermerDetail() {
 
 function fermerNoeud(immediat) {
   if (!ouvert) return;
-  const restaurer = dernierNoeudActif && PAR_ID[dernierNoeudActif];
+  isolerFiche(false);
+  const restaurer = PAR_ID[dernierNoeudActif || ouvert];
   dernierNoeudActif = null;
   if (detailOuvert) fermerDetail();
   ouvert = null;
@@ -1721,11 +2034,11 @@ function fermerNoeud(immediat) {
     TRANSVERSALES.forEach(e => e.dom.classList.remove('efface'));
     if (restaurer && document.body.classList.contains('clavier')) restaurer.dom.focus();
   };
-  if (immediat) { panneau.hidden = true; } else {
-    minuteurs.push(setTimeout(() => { panneau.hidden = true; }, 500));
+  if (immediat || doux()) { panneau.hidden = true; } else {
+    setTimeout(() => { if (!ouvert) panneau.hidden = true; }, 500);
   }
-  VISIBLES.forEach(n => poserEtiquette(n, n.pos.ancrage, n.pos.x - n.bx, n.pos.y - n.by));
-  if (petit()) { rendre(); etat.textContent = ''; return; }
+  VISIBLES.forEach(n => poserEtiquette(n, n.pos.ancrage, n.pos.x - n.bx, n.pos.y - n.by + (n.etiq.length-1)*6));
+  if (petit()) { recadrer(false); rendre(); etat.textContent = 'Touchez une rubrique pour explorer'; return; }
   const cibles = {};
   VISIBLES.forEach(n => cibles[n.id] = {x:n.bx, y:n.by});
   animer(cibles, immediat ? 1 : 750, rendre);
@@ -1749,7 +2062,10 @@ function viserListe(cle) {
   if (!cle) return;
   const t = document.getElementById(cle);
   if (!t) return;
-  if (t.classList.contains('fiche')) t.classList.add('vise');
+  if (t.classList.contains('fiche')) {
+    t.classList.add('vise');
+    if (!t.classList.contains('deploye')) t.querySelector('.deplier')?.click();
+  }
   t.scrollIntoView({behavior:doux() ? 'auto' : 'smooth', block:'start'});
 }
 
@@ -1800,18 +2116,18 @@ function poserMode(m, sansRoute) {
   document.body.classList.toggle('mode-liste', liste);
   document.body.classList.toggle('mode-graphe', !liste);
   bBascule.textContent = liste ? 'Vue graphe' : 'Vue liste';
-  bBascule.setAttribute('aria-pressed', liste ? 'true' : 'false');
+  bBascule.title = liste ? 'Afficher le graphe interactif' : 'Afficher le curriculum vitæ sous forme de document';
   bRecadre.hidden = liste;
   bRejoue.hidden = liste;
   try { localStorage.setItem('cv-vue', m); } catch (e) {}
-  if (!liste) requestAnimationFrame(() => recadrer(false));
+  if (!liste && !ouvert) recadrer(false);
   if (!sansRoute) router();
 }
 
 bBascule.addEventListener('click', () => {
   poserMode(document.body.classList.contains('mode-liste') ? 'graphe' : 'liste');
 });
-bRecadre.addEventListener('click', () => recadrer(true));
+bRecadre.addEventListener('click', () => { if (ouvert) aller(''); else recadrer(true); });
 bRejoue.addEventListener('click', ev => { ev.stopPropagation(); if (ouvert) aller(''); jouer(); });
 
 /* Repli du détail dans la vue liste */
@@ -1877,8 +2193,26 @@ new ResizeObserver(entrees => {
   clearTimeout(attenteTaille);
   attenteTaille = setTimeout(() => {
     if (document.body.classList.contains('mode-liste')) return;
-    if (ouvert) { calerPanneau(); return; }
-    if (vueLibre) poserVue(vue.x + vue.w / 2, vue.y + vue.h / 2, vue.w);
+    if (ouvert) {
+      isolerFiche(petit());
+      if (svg.classList.contains('petit') !== petit()) recadrer(false);
+      if (petit()) {
+        document.body.classList.remove('niveau3');
+        panneau.style.left = '';
+      } else {
+        document.body.classList.toggle('niveau3', !!detailOuvert);
+        const cadre = cadrageBase();
+        poserVue(cadre.cx,cadre.cy,cadre.l,true);
+        const parent = PAR_ID[ouvert];
+        poserEtiquette(parent,'middle',0,parent.r+28);
+        VISIBLES.filter(n => n.parent === ouvert).forEach(n => poserEtiquette(n,'start',n.r+14,4));
+        const colonne = dispositionColonne(detailOuvert ? 3 : 2);
+        calerPanneau(colonne.bord);
+        animer(colonne.cibles, 90);
+      }
+      return;
+    }
+    if (vueLibre && svg.classList.contains('petit') === petit()) poserVue(vue.x + vue.w / 2, vue.y + vue.h / 2, vue.w);
     else recadrer(false);
   }, 180);
 }).observe(svg.parentNode);
@@ -1894,7 +2228,7 @@ requestAnimationFrame(() => {
   if (vueInitiale === 'graphe' && !PAR_ID[cible] && !document.body.classList.contains('clavier')) jouer(); else toutMontrer();
   router();
   if (petit() && !ouvert) {
-    etat.textContent = 'Glissez pour explorer · pincez pour zoomer';
+    etat.textContent = 'Touchez une rubrique pour explorer';
     svg.addEventListener('pointerdown', () => { etat.textContent = ''; }, {once:true});
   }
 });

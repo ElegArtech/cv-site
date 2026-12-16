@@ -14,8 +14,9 @@ structure et le comportement technique. Les contenus ci-dessous en sont exclus.
 
 Ne sont pas concédés sous MIT :
 
-- le CV PDF et les fichiers de `assets/` ;
+- le CV, le portfolio IA en PDF et les fichiers de `assets/` ;
 - les photographies, captures, logos et autres images de `codicillus/assets/`,
+  `rationarium/assets/` et `portfolio/`,
   ainsi que `favicon.svg` et `.thumbnail` ;
 - les textes du parcours professionnel, biographies, coordonnées, données
   personnelles et métadonnées correspondantes, même intégrés au HTML ou au JSON-LD ;
